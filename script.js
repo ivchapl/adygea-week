@@ -1,189 +1,453 @@
-const days = [
-  {
-    index: 'День 01 · 8 августа', place: 'Даховская · каменный мост', theme: 'theme-arrival', level: 'лёгкий', levelClass: 'easy', distance: '3–5 км', note: 'без набора темпа', time: '12:00 — 20:00',
-    title: 'Приехать. Замедлиться. Настроиться.',
-    text: 'Спокойный заезд через Майкоп, заселение и первая прогулка к старому Даховскому мосту или вдоль Белой. Задача дня — не «успеть побольше», а почувствовать место.',
-    list: ['обед по дороге или после заселения', 'проверка прогноза и статуса маршрутов', 'ранний сон перед первым активным днём'],
-    weather: 'Короткая прогулка между осадками, местная кухня и отдых.'
-  },
-  {
-    index: 'День 02 · 9 августа', place: 'Хребет Уна-Коз · высота', theme: 'theme-height', level: 'средний', levelClass: 'medium', distance: '5–7 км', note: 'с остановками', time: '09:00 — 17:00',
-    title: 'Подняться выше леса.',
-    text: 'Канатная дорога сокращает набор высоты, а наверху остаётся приятная прогулка по хребту с видами на долину Белой. Длину маршрута выбирайте по самочувствию и погоде.',
-    list: ['выехать до основной жары', 'ветровка даже при солнце внизу', 'не подходить к краям в туман и сильный ветер'],
-    weather: 'Перенести высоту на ясный день; выбрать Хаджохскую теснину или неспешную прогулку.'
-  },
-  {
-    index: 'День 03 · 10 августа', place: 'Лаго-Наки · плато', theme: 'theme-plateau', level: 'умеренный', levelClass: 'easy', distance: '4–6 км', note: 'на высоте', time: '08:00 — 17:00',
-    title: 'Увидеть простор Лаго-Наки.',
-    text: 'Ранний выезд к плато, обзорные точки и разрешённый прогулочный участок по фактическому статусу. Большую Азишскую пещеру можно оставить как дополнение или запасной план.',
-    list: ['уточнить открытие маршрута и пропуск', 'взять тёплый слой и воду', 'не планировать вершины как обязательную цель'],
-    weather: 'Пещера, кафе с панорамой и короткие остановки ниже облачности.'
-  },
-  {
-    index: 'День 04 · 11 августа', place: 'Руфабго · Хаджох', theme: 'theme-water', level: 'средний', levelClass: 'medium', distance: '6–9 км', note: 'ступени и корни', time: '09:30 — 18:00',
-    title: 'Идти за шумом воды.',
-    text: 'Маршрут к водопадам Руфабго в комфортном темпе, затем — каньон или Хаджохская теснина. Два объекта оставляем только при хороших силах: один качественно лучше, чем оба в спешке.',
-    list: ['обувь с цепким протектором', 'не заходить за ограждения у воды', 'после маршрута — спокойный вечер'],
-    weather: 'После ливня не идти по скользким участкам; заменить маршрут оборудованной тесниной.'
-  },
-  {
-    index: 'День 05 · 12 августа', place: 'Гузерипль · заповедный лес', theme: 'theme-reserve', level: 'умеренный', levelClass: 'easy', distance: '5–7 км', note: 'лес и остановки', time: '09:00 — 18:00',
-    title: 'День старого леса и каньонов.',
-    text: 'Дорога через Хамышки и Гранитный каньон, знакомство с кордоном заповедника в Гузерипле и прогулка по доступным экотропам. Партизанская поляна — только если остаётся время и погода ясная.',
-    list: ['остановки — лишь в безопасных карманах', 'проверить часы работы кордона', 'не кормить животных и не сходить с троп'],
-    weather: 'Ограничиться кордоном, музеем природы и короткой прогулкой в посёлке.'
-  },
-  {
-    index: 'День 06 · 13 августа', place: 'Река Белая · рафтинг', theme: 'theme-rafting', level: 'активный', levelClass: 'medium', distance: '1,5–2 ч', note: 'на воде', time: '10:00 — 16:00',
-    title: 'Добавить ровно столько драйва.',
-    text: 'Умеренный участок Белой с инструктором, шлемом и спасжилетом. После — тёплый душ, обед и лёгкая прогулка. Это активность ради эмоций, а не проверка смелости.',
-    list: ['сообщить инструктору об ограничениях по здоровью', 'уточнить сложность участка и уровень воды', 'взять сухой комплект и обувь, которая держится на ноге'],
-    weather: 'Организатор обязан отменить или сменить участок при опасном уровне воды; выбрать спа или прогулку.'
-  },
-  {
-    index: 'День 07 · 14 августа', place: 'Хамышки · тихий день', theme: 'theme-height', level: 'лёгкий', levelClass: 'easy', distance: '3–5 км', note: 'по настроению', time: '10:00 — 18:00',
-    title: 'Никуда не спешить.',
-    text: 'Резервный день на любимое место, неспешные Хамышки или прогулку у базы. Он нужен, чтобы неделя не превратилась в марафон и чтобы плохая погода не забрала главный маршрут.',
-    list: ['выспаться и долго позавтракать', 'повторить место, которое понравилось Наташе', 'собраться вечером без суеты'],
-    weather: 'Именно для этого день и оставлен гибким: уютное кафе, отдых и перенос впечатлений в фотографии.'
-  },
-  {
-    index: 'День 08 · 15 августа', place: 'Даховская → Краснодар', theme: 'theme-home', level: 'лёгкий', levelClass: 'easy', distance: '2–3 км', note: 'мягкий финал', time: '08:30 — 15:00',
-    title: 'Уехать с запасом сил.',
-    text: 'Поздний завтрак, короткая прогулка у базы и дорога домой до вечернего трафика. Никакого «последнего большого маршрута» — поездка заканчивается легко.',
-    list: ['проверить вещи и обувь после сушки', 'купить местные продукты по дороге', 'заложить остановку на обед'],
-    weather: 'Дождь не мешает: спокойно собраться и выехать раньше.'
-  }
-];
+document.documentElement.classList.add('js');
 
-const stayData = {
-  dakh: {
-    label: 'База 01', name: 'Даховская', sub: 'между плато и ущельем', verdict: 'Лучший баланс логистики', title: 'Удобнее для первого знакомства',
-    text: 'Ближе к развилке на Лаго-Наки, канатной дороге и Каменномостскому. Больше кафе и вариантов размещения, проще перестраивать день по погоде.',
-    pros: ['+ меньше ежедневных перегонов', '+ шире выбор жилья', '− в популярных местах оживлённее']
-  },
-  hamy: {
-    label: 'База 02', name: 'Хамышки', sub: 'лес, тишина и река', verdict: 'Лучший выбор для тишины', title: 'Спокойнее и ближе к Гузериплю',
-    text: 'Зелёнее, тише и камернее. Удобно для выездов в Гузерипль и прогулок без курортной суеты, но до Лаго-Наки и части кафе придётся ездить дальше.',
-    pros: ['+ больше тишины и природы', '+ приятнее отдыхать вечером', '− меньше кафе и сервисов рядом']
-  }
-};
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
-const budgets = {
-  simple: { shares: [47, 25, 13, 15], tip: 'Рациональный сценарий: простой гостевой дом, завтраки самостоятельно, одна главная платная активность и больше бесплатных прогулок.' },
-  balanced: { shares: [42, 23, 20, 15], tip: 'Оптимум для пары: комфортное жильё, завтраки, обычные кафе, рафтинг и одна платная экскурсия или канатная дорога.' },
-  comfort: { shares: [50, 20, 20, 10], tip: 'Сценарий с комфортом: улучшенный номер, хорошие ужины, индивидуальный гид на один день и запас на смену планов.' }
-};
+/* ---------- Header and menu ---------- */
+const header = $('[data-header]');
+const menuButton = $('.menu-button');
+const nav = $('#site-nav');
 
-const header = document.querySelector('[data-header]');
-const menuButton = document.querySelector('.menu-button');
-const nav = document.querySelector('.site-nav');
-
-const setHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 24);
+function setHeader() {
+  header.classList.toggle('is-solid', window.scrollY > 40 || nav.classList.contains('is-open'));
+}
 setHeader();
 window.addEventListener('scroll', setHeader, { passive: true });
 
 menuButton.addEventListener('click', () => {
-  const open = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!open));
-  nav.classList.toggle('is-open', !open);
-  document.body.classList.toggle('menu-open', !open);
+  const open = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('is-open', open);
+  setHeader();
 });
-
-nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+$$('a', nav).forEach(link => link.addEventListener('click', () => {
   menuButton.setAttribute('aria-expanded', 'false');
   nav.classList.remove('is-open');
-  document.body.classList.remove('menu-open');
+  setHeader();
 }));
 
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('is-visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-const dayPanel = document.querySelector('#day-panel');
-const renderDay = (index) => {
-  const day = days[index];
-  dayPanel.innerHTML = `
-    <div class="day-visual ${day.theme}">
-      <span class="day-index">${day.index}</span>
-      <div class="day-landscape" aria-hidden="true"><i></i><i></i><i></i></div>
-      <p class="day-place">${day.place}</p>
-    </div>
-    <div class="day-copy">
-      <div class="day-meta"><span class="load-badge ${day.levelClass}">${day.level}</span><span>${day.distance}</span><span>${day.note}</span></div>
-      <p class="day-time">${day.time}</p>
-      <h3>${day.title}</h3>
-      <p>${day.text}</p>
-      <ul class="day-list">${day.list.map(item => `<li>${item}</li>`).join('')}</ul>
-      <div class="weather-plan"><span>Если дождь</span><p>${day.weather}</p></div>
-    </div>`;
-};
-
-document.querySelectorAll('.day-tab').forEach((tab, index) => {
-  tab.addEventListener('click', () => {
-    document.querySelectorAll('.day-tab').forEach(item => {
-      item.classList.remove('is-active');
-      item.setAttribute('aria-selected', 'false');
+/* ---------- Reveal on scroll ---------- */
+const reveals = $$('.reveal');
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
     });
-    tab.classList.add('is-active');
-    tab.setAttribute('aria-selected', 'true');
-    renderDay(index);
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(el => io.observe(el));
+} else {
+  reveals.forEach(el => el.classList.add('in'));
+}
+
+/* ---------- Hero slideshow ---------- */
+const slides = $$('.hero-slides img');
+const dots = $$('.hero-dots button');
+const heroCoord = $('[data-hero-coord]');
+const heroPlace = $('[data-hero-place]');
+let slide = 0;
+let slideTimer;
+
+function showSlide(i) {
+  slide = (i + slides.length) % slides.length;
+  slides.forEach((img, n) => img.classList.toggle('is-active', n === slide));
+  dots.forEach((d, n) => {
+    d.setAttribute('aria-pressed', 'false');
+    if (n === slide) { void d.offsetWidth; d.setAttribute('aria-pressed', 'true'); }
   });
-  tab.addEventListener('keydown', event => {
-    if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
-    event.preventDefault();
-    const count = document.querySelectorAll('.day-tab').length;
-    const next = event.key === 'ArrowRight' ? (index + 1) % count : (index + count - 1) % count;
-    document.querySelectorAll('.day-tab')[next].focus();
-    document.querySelectorAll('.day-tab')[next].click();
+  heroCoord.textContent = slides[slide].dataset.coord;
+  heroPlace.textContent = slides[slide].dataset.place;
+}
+function startSlides() {
+  clearInterval(slideTimer);
+  slideTimer = setInterval(() => { if (!document.hidden) showSlide(slide + 1); }, 6000);
+}
+dots.forEach((d, n) => d.addEventListener('click', () => { showSlide(n); startSlides(); }));
+startSlides();
+
+/* ---------- Data ---------- */
+const SEASONS = { spring: 'весна', summer: 'лето', autumn: 'осень', winter: 'зима' };
+const ALL = ['spring', 'summer', 'autumn', 'winter'];
+
+const stops = [
+  {
+    id: 'hadzhokh', name: 'Хаджохская теснина', short: 'Хаджох', place: 'Каменномостский',
+    img: 'images/trip/hadzhokh.jpg', cap: 'Наше фото',
+    text: 'Белая прорезала известняк на глубину до 40 метров. Сверху смотришь на бирюзовую воду, которая исчезает в гроте под скалой. Нам повезло с солнцем: цвет воды был точно как на фото.',
+    best: 'Бирюзовая вода и подвесные мостики над каньоном.',
+    next: 'Приехать весной, когда воды больше и она грохочет.',
+    x: 413, y: 128, dur: '1–1,5 часа', effort: 'легко', seasons: ALL
+  },
+  {
+    id: 'rufabgo', name: 'Водопады Руфабго', short: 'Руфабго', place: 'Каменномостский',
+    img: 'images/trip/rufabgo-fall.jpg', cap: 'Наше фото',
+    text: 'Тропа идёт через буковый лес вдоль ручья. Водопад падает в каменную чашу со слоистыми, как страницы книги, стенами. После дождей вода мутная, зато шумит сильнее.',
+    best: 'Слоистые стены чаши и папоротники на скалах.',
+    next: 'Дойти до дальних водопадов выше по ущелью.',
+    x: 426, y: 160, dur: '2–2,5 часа', effort: 'средне', seasons: ['spring', 'summer', 'autumn']
+  },
+  {
+    id: 'dakh', name: 'Старый каменный мост', short: 'Мост', place: 'Даховская',
+    img: 'images/trip/bridge-river.jpg', cap: 'Наше фото',
+    text: 'Мы жили в Даховской, в отеле «Аммонит». Вечером гуляли по станице. Под мостом каменное русло, отполированное водой до серебристого блеска. Лучшее место, чтобы просто постоять и послушать реку.',
+    best: 'Тишина вечером и шум воды под ногами.',
+    next: 'Прийти на рассвете, пока над рекой туман.',
+    x: 442, y: 270, dur: '30–60 минут', effort: 'легко', seasons: ALL
+  },
+  {
+    id: 'unakoz', name: 'Савранская канатная дорога', short: 'Уна-Коз', place: 'Хребет Уна-Коз',
+    img: 'images/trip/una-koz-view.jpg', cap: 'Наше фото',
+    text: 'Подъём над жёлто-оранжевым лесом. Наверху белые скалы, каменная арка, сквозь которую видна долина, и вдалеке снежные вершины Главного Кавказского хребта.',
+    best: 'Арка в скале с видом на долину Белой.',
+    next: 'Пройти тропу к Чёртову Пальцу целиком.',
+    x: 400, y: 232, dur: '2–3 часа', effort: 'легко', seasons: ALL
+  },
+  {
+    id: 'guzeripl', name: 'Кордон Гузерипль', short: 'Гузерипль', place: 'Кавказский заповедник',
+    img: 'images/guzeripl.jpg', cap: 'Иллюстрация',
+    text: 'Ворота Кавказского заповедника. Зашли в музей природы, посмотрели зубров в вольере и осмотрели дольмен, которому несколько тысяч лет. По дороге вдоль Белой открывается Гранитный каньон.',
+    best: 'Зубры совсем рядом и древний дольмен в лесу.',
+    next: 'Пройти по одной из троп заповедника за кордоном.',
+    x: 324, y: 738, dur: '2–3 часа', effort: 'легко', seasons: ALL
+  },
+  {
+    id: 'lago', name: 'Плато Лаго-Наки', short: 'Лаго-Наки', place: 'Высота около 2000 м',
+    img: 'images/lago-naki.jpg', cap: 'Иллюстрация',
+    text: 'Доехали по серпантину до плато и погуляли недалеко от стоянки. Простор, ветер и облака на уровне глаз. За кордон в этот раз не пошли, это главная цель на следующую поездку.',
+    best: 'Ощущение простора после лесных ущелий.',
+    next: 'Пройти за кордон: луга, воронки, вид на Оштен и Фишт.',
+    x: 135, y: 554, dur: '1–2 часа', effort: 'легко', seasons: ['summer', 'autumn']
+  }
+];
+
+const ideas = [
+  { id: 'lago-beyond', name: 'Лаго-Наки за кордоном', img: 'images/lago-naki.jpg', x: 92, y: 640, label: 'За кордоном',
+    text: 'Луга и карстовые воронки плато, виды на Оштен и Фишт. Дойти до озера Псенодах и обратно — это полный день.',
+    dur: 1, effort: 'средне', seasons: ['summer', 'autumn'] },
+  { id: 'azish', name: 'Большая Азишская пещера', img: null, x: 166, y: 482, label: 'Азишская пещера',
+    text: 'Экскурсия с гидом по залам со сталактитами. Внутри +6…+8° круглый год, так что подходит для любой погоды.',
+    dur: 0.5, effort: 'легко', seasons: ALL },
+  { id: 'granite', name: 'Гранитный каньон', img: 'images/granite-canyon.webp', x: 387, y: 410, label: 'Гранитный каньон',
+    text: 'Розовый гранит и бирюзовая Белая по дороге в Гузерипль. В следующий раз остановиться на площадке и спуститься к воде.',
+    dur: 0.5, effort: 'легко', seasons: ALL },
+  { id: 'guzeripl-trail', name: 'Тропы заповедника в Гузерипле', img: 'images/guzeripl.jpg', x: 296, y: 790, label: 'Тропы заповедника', anchor: 'end',
+    text: 'Музей, зубров и дольмен мы уже видели. Дальше идёт лесная тропа заповедника, например к Партизанской поляне. Нужен пропуск, статус маршрута проверять на сайте заповедника.',
+    dur: 1, effort: 'средне', seasons: ['summer', 'autumn'] },
+  { id: 'rufabgo-upper', name: 'Дальние водопады Руфабго', img: 'images/rufabgo.jpg',
+    text: 'Выше по ущелью водопадов больше 15, но тропа там уже без лестниц и мостиков. Нужна хорошая обувь и сухая погода.',
+    dur: 0.5, effort: 'средне', seasons: ['spring', 'summer', 'autumn'] },
+  { id: 'ammonites', name: 'Долина аммонитов', img: null, x: 458, y: 195, label: 'Долина аммонитов', anchor: 'end',
+    text: 'Окаменелые раковины древнего моря прямо в русле реки, в нескольких километрах от Каменномостского.',
+    dur: 0.5, effort: 'легко', seasons: ['spring', 'summer', 'autumn'] },
+  { id: 'rafting', name: 'Рафтинг на Белой', img: 'images/trip/belaya.jpg', x: 432, y: 335, label: 'Рафтинг',
+    text: 'Спокойный семейный участок с инструктором. Лучшая вода весной и в начале лета.',
+    dur: 0.5, effort: 'активно', seasons: ['spring', 'summer'] },
+  { id: 'hamyshki', name: 'Хамышки', img: null, x: 308, y: 554, label: 'Хамышки',
+    text: 'Тихий посёлок у самого леса. День без программы: неспешный обед, прогулка и ранний вечер.',
+    dur: 0.5, effort: 'отдых', seasons: ALL },
+  { id: 'balloon', name: 'Полёт на воздушном шаре', img: 'images/trip/balloon.jpg',
+    text: 'Видели шар над долиной на закате. Узнать у организаторов, летают ли в наши даты: полёты зависят от ветра.',
+    dur: 0.5, effort: 'легко', seasons: ['spring', 'summer', 'autumn'] },
+  { id: 'winter-lago', name: 'Лаго-Наки в снегу', img: null,
+    text: 'Зимой плато превращается в снежную равнину: снегоступы, лыжи, горячий чай в приюте.',
+    dur: 1, effort: 'средне', seasons: ['winter'] }
+];
+
+const countEl = $('[data-ideas-count]');
+if (countEl) countEl.textContent = ideas.length;
+
+/* ---------- Plan state ---------- */
+const STORE = 'adygea-plan-v1';
+let state = { season: 'summer', chosen: ['lago-beyond', 'granite', 'azish'] };
+try {
+  const saved = JSON.parse(localStorage.getItem(STORE));
+  if (saved && Array.isArray(saved.chosen) && SEASONS[saved.season]) state = saved;
+} catch (e) { /* storage unavailable */ }
+function save() {
+  try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* ignore */ }
+}
+const listeners = [];
+function setChosen(id, on) {
+  const has = state.chosen.includes(id);
+  if (on && !has) state.chosen.push(id);
+  if (!on && has) state.chosen = state.chosen.filter(x => x !== id);
+  save();
+  listeners.forEach(fn => fn());
+}
+
+/* ---------- Route stepper ---------- */
+const track = $('[data-track]');
+const stageImg = $('[data-stage-img]');
+let stepIndex = 0;
+
+track.innerHTML = '<span class="bar" aria-hidden="true"></span>' + stops.map((s, i) => `
+  <li role="presentation">
+    <button class="step-btn" type="button" role="tab" id="step-${s.id}" aria-controls="stage-panel" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">
+      <span class="step-dot">${String(i + 1).padStart(2, '0')}</span>
+      <span class="step-label">${s.short}</span>
+    </button>
+  </li>`).join('');
+const stepButtons = $$('.step-btn', track);
+const bar = $('.bar', track);
+
+function showStep(i, focus = false) {
+  stepIndex = (i + stops.length) % stops.length;
+  const s = stops[stepIndex];
+  stepButtons.forEach((b, n) => {
+    b.setAttribute('aria-selected', String(n === stepIndex));
+    b.tabIndex = n === stepIndex ? 0 : -1;
+    b.classList.toggle('done', n < stepIndex);
+  });
+  if (focus) stepButtons[stepIndex].focus();
+  bar.style.width = `${(stepIndex / (stops.length - 1)) * 83.33}%`;
+  $('#stage-panel').setAttribute('aria-labelledby', `step-${s.id}`);
+  $('[data-stage-index]').textContent = `${String(stepIndex + 1).padStart(2, '0')} / ${String(stops.length).padStart(2, '0')} · ${s.place}`;
+  $('[data-stage-title]').textContent = s.name;
+  $('[data-stage-text]').textContent = s.text;
+  $('[data-stage-best]').textContent = s.best;
+  $('[data-stage-next]').textContent = s.next;
+  $('[data-stage-cap]').textContent = s.cap;
+  if (stageImg.getAttribute('src') !== s.img) {
+    stageImg.classList.add('is-swapping');
+    setTimeout(() => {
+      stageImg.src = s.img;
+      stageImg.alt = s.name;
+      stageImg.onload = () => stageImg.classList.remove('is-swapping');
+      if (stageImg.complete) stageImg.classList.remove('is-swapping');
+    }, reduceMotion ? 0 : 220);
+  } else {
+    stageImg.alt = s.name;
+  }
+}
+stepButtons.forEach((b, i) => b.addEventListener('click', () => showStep(i)));
+track.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); showStep(stepIndex + 1, true); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); showStep(stepIndex - 1, true); }
+});
+$('[data-stage-prev]').addEventListener('click', () => showStep(stepIndex - 1));
+$('[data-stage-fwd]').addEventListener('click', () => showStep(stepIndex + 1));
+addSwipe($('.stage-photo'), dir => showStep(stepIndex + dir));
+showStep(0);
+
+/* ---------- Gallery lightbox ---------- */
+const lightbox = $('[data-lightbox]');
+const lbImg = $('[data-lb-img]');
+const lbCap = $('[data-lb-cap]');
+const shots = $$('.g-item').map(btn => {
+  const img = $('img', btn);
+  return { src: img.getAttribute('src'), alt: img.alt, cap: $('span', btn).textContent };
+});
+let shot = 0;
+function showShot(i) {
+  shot = (i + shots.length) % shots.length;
+  lbImg.src = shots[shot].src;
+  lbImg.alt = shots[shot].alt;
+  lbCap.textContent = `${shots[shot].cap} · ${shot + 1} из ${shots.length}`;
+}
+$$('.g-item').forEach((btn, i) => btn.addEventListener('click', () => {
+  showShot(i);
+  if (typeof lightbox.showModal === 'function') lightbox.showModal();
+  else lightbox.setAttribute('open', '');
+}));
+function closeLightbox() {
+  if (typeof lightbox.close === 'function') lightbox.close(); else lightbox.removeAttribute('open');
+}
+$('[data-lb-close]').addEventListener('click', closeLightbox);
+$('[data-lb-prev]').addEventListener('click', () => showShot(shot - 1));
+$('[data-lb-next]').addEventListener('click', () => showShot(shot + 1));
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+lightbox.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') showShot(shot + 1);
+  if (e.key === 'ArrowLeft') showShot(shot - 1);
+});
+addSwipe(lightbox, dir => showShot(shot + dir));
+
+/* ---------- Map ---------- */
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const pinsLayer = $('[data-pins]');
+const mapItems = [
+  ...stops.map(s => ({ ...s, kind: 'visited', label: s.short === 'Мост' ? 'Даховская' : s.short })),
+  ...ideas.filter(i => i.x).map(i => ({ ...i, kind: 'next' }))
+];
+const leftLabels = new Set(['unakoz']);
+let activePin = 'hadzhokh';
+
+mapItems.forEach(item => {
+  const g = document.createElementNS(SVG_NS, 'g');
+  g.setAttribute('class', `pin ${item.kind}`);
+  g.setAttribute('tabindex', '0');
+  g.setAttribute('role', 'button');
+  g.setAttribute('aria-label', `${item.name}: ${item.kind === 'visited' ? 'были' : 'в следующий раз'}`);
+  g.dataset.id = item.id;
+  const anchorEnd = item.anchor === 'end' || leftLabels.has(item.id);
+  g.innerHTML = `
+    <circle class="halo" cx="${item.x}" cy="${item.y}" r="12"></circle>
+    <circle class="dot" cx="${item.x}" cy="${item.y}" r="8"></circle>
+    <text x="${item.x + (anchorEnd ? -16 : 16)}" y="${item.y + 5}" text-anchor="${anchorEnd ? 'end' : 'start'}">${item.label}</text>`;
+  g.addEventListener('click', () => selectPin(item.id));
+  g.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectPin(item.id); }
+  });
+  pinsLayer.appendChild(g);
+});
+
+const panelToggle = $('[data-panel-toggle]');
+function seasonText(list) {
+  return list.length === 4 ? 'круглый год' : list.map(s => SEASONS[s]).join(', ');
+}
+function durText(item) {
+  if (typeof item.dur === 'string') return item.dur;
+  return item.dur === 1 ? 'целый день' : 'полдня';
+}
+function selectPin(id) {
+  activePin = id;
+  const item = mapItems.find(m => m.id === id);
+  $$('.pin', pinsLayer).forEach(p => p.classList.toggle('active', p.dataset.id === id));
+  const panelImg = $('[data-panel-img]');
+  panelImg.src = item.img || 'images/trip/una-koz-view.jpg';
+  panelImg.alt = item.name;
+  const status = $('[data-panel-status]');
+  status.textContent = item.kind === 'visited' ? 'Были в октябре 2026' : 'В следующий раз';
+  status.classList.toggle('is-next', item.kind !== 'visited');
+  $('[data-panel-title]').textContent = item.name;
+  $('[data-panel-text]').textContent = item.text;
+  $('[data-panel-dur]').textContent = durText(item);
+  $('[data-panel-effort]').textContent = item.effort;
+  $('[data-panel-season]').textContent = seasonText(item.seasons);
+  panelToggle.hidden = item.kind === 'visited';
+  syncPanelToggle();
+}
+function syncPanelToggle() {
+  const on = state.chosen.includes(activePin);
+  panelToggle.setAttribute('aria-pressed', String(on));
+  panelToggle.textContent = on ? '✓ В нашем плане' : 'Добавить в план';
+  $$('.pin.next', pinsLayer).forEach(p => p.classList.toggle('planned', state.chosen.includes(p.dataset.id)));
+}
+panelToggle.addEventListener('click', () => setChosen(activePin, !state.chosen.includes(activePin)));
+listeners.push(syncPanelToggle);
+selectPin('hadzhokh');
+
+/* ---------- Planner ---------- */
+const ideaList = $('[data-ideas]');
+const seasonButtons = $$('[data-season]');
+
+function initials(name) {
+  return name.split(/\s+/).filter(w => w.length > 2).slice(0, 2).map(w => w[0]).join('');
+}
+ideaList.innerHTML = ideas.map(i => `
+  <li>
+    <label class="idea" data-idea="${i.id}">
+      <input type="checkbox" id="idea-${i.id}" value="${i.id}">
+      ${i.img ? `<img src="${i.img}" alt="" loading="lazy">` : `<span class="idea-tile mono" aria-hidden="true">${initials(i.name)}</span>`}
+      <span class="idea-text">
+        <b>${i.name}</b>
+        <small>${i.text}</small>
+        <span class="idea-tags">
+          <span class="tag">${durText(i)}</span>
+          <span class="tag">${i.effort}</span>
+          <span class="tag" data-season-tag>${seasonText(i.seasons)}</span>
+        </span>
+      </span>
+      <span class="idea-check" aria-hidden="true">✓</span>
+    </label>
+  </li>`).join('');
+
+$$('input', ideaList).forEach(input => input.addEventListener('change', () => setChosen(input.value, input.checked)));
+seasonButtons.forEach(btn => btn.addEventListener('click', () => {
+  state.season = btn.dataset.season;
+  save();
+  listeners.forEach(fn => fn());
+}));
+$('.season-row').addEventListener('keydown', e => {
+  const i = seasonButtons.findIndex(b => b.dataset.season === state.season);
+  const step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+  if (!step) return;
+  e.preventDefault();
+  const next = seasonButtons[(i + step + seasonButtons.length) % seasonButtons.length];
+  next.click();
+  next.focus();
+});
+$('[data-plan-reset]').addEventListener('click', () => {
+  state.chosen = [];
+  save();
+  listeners.forEach(fn => fn());
+});
+
+function daysWord(n) {
+  if (!Number.isInteger(n)) return 'дня';
+  const m10 = n % 10, m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return 'день';
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'дня';
+  return 'дней';
+}
+function formatNum(n) { return String(n).replace('.', ','); }
+
+function renderPlanner() {
+  seasonButtons.forEach(b => {
+    const on = b.dataset.season === state.season;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  ideas.forEach(i => {
+    const label = $(`[data-idea="${i.id}"]`, ideaList);
+    const fits = i.seasons.includes(state.season);
+    $('input', label).checked = state.chosen.includes(i.id);
+    label.classList.toggle('off-season', !fits);
+    const tag = $('[data-season-tag]', label);
+    tag.classList.toggle('off', !fits);
+    tag.textContent = fits ? seasonText(i.seasons) : `не для: ${SEASONS[state.season]}`;
+  });
+
+  const chosen = ideas.filter(i => state.chosen.includes(i.id));
+  const days = Math.ceil(chosen.reduce((sum, i) => sum + i.dur, 0) * 2) / 2;
+  $('[data-plan-days]').textContent = formatNum(days);
+  $('[data-plan-days-word]').textContent = daysWord(days);
+  $('[data-plan-sub]').textContent = chosen.length
+    ? `на месте, сезон: ${SEASONS[state.season]}. Плюс дорога из Краснодара, около 3 часов в каждую сторону.`
+    : 'Отметьте места слева';
+  $('[data-plan-list]').innerHTML = chosen.map(i => `<li>${i.name} <span>· ${durText(i)}</span></li>`).join('');
+
+  const off = chosen.filter(i => !i.seasons.includes(state.season));
+  const warn = $('[data-plan-warn]');
+  warn.hidden = off.length === 0;
+  if (off.length) {
+    warn.textContent = `Не по сезону: ${off.map(i => `${i.name} (лучше ${seasonText(i.seasons)})`).join('; ')}.`;
+  }
+}
+listeners.push(renderPlanner);
+renderPlanner();
+syncPanelToggle();
+
+/* ---------- Food tabs ---------- */
+const foodTabs = $$('.food-tabs [role="tab"]');
+function selectFoodTab(tab, focus) {
+  foodTabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  if (focus) tab.focus();
+}
+foodTabs.forEach((tab, i) => {
+  tab.addEventListener('click', () => selectFoodTab(tab));
+  tab.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      selectFoodTab(foodTabs[(i + 1) % foodTabs.length], true);
+    }
   });
 });
 
-document.querySelectorAll('[data-stay]').forEach(button => button.addEventListener('click', () => {
-  document.querySelectorAll('[data-stay]').forEach(item => item.classList.toggle('is-active', item === button));
-  const data = stayData[button.dataset.stay];
-  const card = document.querySelector('[data-stay-card]');
-  card.querySelector('.stay-picture span').textContent = data.label;
-  card.querySelector('.stay-picture strong').textContent = data.name;
-  card.querySelector('.stay-picture p').textContent = data.sub;
-  card.querySelector('.stay-verdict').textContent = data.verdict;
-  card.querySelector('.stay-info h3').textContent = data.title;
-  card.querySelector('.stay-info > p:not(.stay-verdict)').textContent = data.text;
-  card.querySelector('.stay-pros').innerHTML = data.pros.map(item => `<span>${item}</span>`).join('');
-}));
-
-document.querySelectorAll('[data-budget]').forEach(button => button.addEventListener('click', () => {
-  document.querySelectorAll('[data-budget]').forEach(item => item.classList.toggle('is-active', item === button));
-  const data = budgets[button.dataset.budget];
-  const [stay, food, activity, road] = data.shares;
-  const donut = document.querySelector('.donut');
-  donut.style.setProperty('--stay', stay);
-  donut.style.setProperty('--food', food);
-  donut.style.setProperty('--activity', activity);
-  donut.style.setProperty('--road', road);
-  ['stay', 'food', 'activity', 'road'].forEach((key, i) => {
-    document.querySelector(`[data-share="${key}"]`).textContent = `≈ ${data.shares[i]}%`;
-  });
-  document.querySelector('[data-budget-tip]').textContent = data.tip;
-}));
-
-const packInputs = [...document.querySelectorAll('[data-pack-list] input')];
-let savedPack = [];
-try { savedPack = JSON.parse(localStorage.getItem('adygea-pack') || '[]'); } catch { savedPack = []; }
-packInputs.forEach(input => { input.checked = savedPack.includes(input.value); });
-
-const updatePack = () => {
-  const checked = packInputs.filter(input => input.checked);
-  document.querySelector('[data-pack-count]').textContent = `${checked.length} / ${packInputs.length}`;
-  document.querySelector('[data-pack-bar]').style.width = `${checked.length / packInputs.length * 100}%`;
-  try { localStorage.setItem('adygea-pack', JSON.stringify(checked.map(input => input.value))); } catch { /* Файл может быть открыт в приватном режиме без хранилища. */ }
-};
-packInputs.forEach(input => input.addEventListener('change', updatePack));
-updatePack();
+/* ---------- Swipe helper ---------- */
+function addSwipe(el, onSwipe) {
+  let x0 = null, y0 = null;
+  el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  el.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    const dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) onSwipe(dx < 0 ? 1 : -1);
+    x0 = null;
+  }, { passive: true });
+}
