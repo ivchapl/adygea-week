@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c32">
+  <meta name="description" content="Неделя в горной Адыгее для Игоря и Наташи: маршрут из Краснодара, Лаго-Наки, Гузерипль, каньоны, водопады и рафтинг.">
+  <title>Адыгея · неделя на двоих</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:200;background:#c8892a;color:#1b1407;text-align:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));font:600 15px/1.4 system-ui,sans-serif">Это наш первый план поездки. <a href="../" style="color:inherit">Как всё прошло на самом деле, 10–12 октября 2026 →</a></div>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Адыгея — наверх">
+      <span class="brand-mark" aria-hidden="true">▲</span>
+      <span>Адыгея <i>на двоих</i></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Открыть меню</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#places">Места</a>
+      <a href="#week">8 дней</a>
+      <a href="#dakh-guide">Даховская</a>
+      <a href="#food">Кухня</a>
+      <a class="nav-cta" href="#checklist">Собраться</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="contour contour-one" aria-hidden="true"></div>
+      <div class="contour contour-two" aria-hidden="true"></div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>Из Краснодара</span><b></b><span>8–15 августа 2026</span></p>
+        <h1 id="hero-title">Неделя, в которой<br><em>дышится глубже</em></h1>
+        <p class="hero-lead">Семь ночей в горной Адыгее для Игоря и Наташи: лесные тропы, плато Лаго-Наки, река Белая и достаточно движения — без палаток, гонки и экстремальных нагрузок.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#week">Смотреть программу <span aria-hidden="true">↘</span></a>
+          <a class="button button-ghost" href="#route">Как добраться</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal delay-1" aria-label="Кратко о поездке">
+        <div class="hero-card-top">
+          <span>01</span>
+          <span>План поездки</span>
+        </div>
+        <div class="mountain-scene" role="img" aria-label="Стилизованный вид гор Адыгеи">
+          <div class="sun"></div>
+          <div class="ridge ridge-back"></div>
+          <div class="ridge ridge-mid"></div>
+          <div class="ridge ridge-front"></div>
+          <span class="place-label label-plateau">Лаго-Наки</span>
+          <span class="place-label label-river">река Белая</span>
+        </div>
+        <div class="trip-stats">
+          <div><strong>7</strong><span>ночей</span></div>
+          <div><strong>2</strong><span>человека</span></div>
+          <div><strong>1</strong><span>уютная база</span></div>
+        </div>
+      </div>
+
+      <div class="hero-foot" aria-hidden="true">
+        <span>44°17′ с. ш.</span>
+        <span class="scroll-line"></span>
+        <span>Даховская · Хамышки</span>
+      </div>
+    </section>
+
+    <section class="photo-story" aria-labelledby="photo-title">
+      <div class="photo-story-head reveal">
+        <p class="kicker">Наташа, представь</p>
+        <h2 id="photo-title">Вот так может выглядеть<br>ваша неделя</h2>
+        <p>Не одна длинная экскурсия, а коллекция разных состояний: простор, прохлада воды, лес и немного приключения.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card photo-wide reveal">
+          <img src="../images/lago-naki.jpg" alt="Зелёные склоны и горные панорамы плато Лаго-Наки" loading="lazy">
+          <figcaption><span>День 03</span><strong>Лаго-Наки</strong><small>простор и воздух</small></figcaption>
+        </figure>
+        <figure class="photo-card reveal delay-1">
+          <img src="../images/rufabgo.jpg" alt="Каскадный водопад Руфабго среди скал" loading="lazy">
+          <figcaption><span>День 04</span><strong>Руфабго</strong><small>прохлада воды</small></figcaption>
+        </figure>
+        <figure class="photo-card reveal">
+          <img src="../images/granite-canyon.webp" alt="Бирюзовая река Белая в Гранитном каньоне" loading="lazy">
+          <figcaption><span>День 05</span><strong>Гранитный каньон</strong><small>камень и течение</small></figcaption>
+        </figure>
+        <figure class="photo-card photo-wide reveal delay-1">
+          <img src="../images/guzeripl.jpg" alt="Лесистые горы и скалы рядом с Гузериплем" loading="lazy">
+          <figcaption><span>День 05</span><strong>Гузерипль</strong><small>заповедный лес</small></figcaption>
+        </figure>
+      </div>
+      <p class="photo-credit">Фотографии мест: <a href="https://gornaya-derevnya.ru/activity/attractions/plato-lagonaki/" target="_blank" rel="noopener">«Горная деревня»</a>, <a href="https://dah-sl.ru/infrastruktura/dostoprimechatelnosti/granitnyj-kanon/" target="_blank" rel="noopener">«Даховская слобода»</a>, <a href="https://psygups.ru/dostoprimechatelnosti/" target="_blank" rel="noopener">«Псыгупс»</a>.</p>
+    </section>
+
+    <section class="intro section" id="why">
+      <div class="section-heading reveal">
+        <p class="kicker">Почему именно здесь</p>
+        <h2>Горы близко.<br>Темп — ваш.</h2>
+      </div>
+      <div class="intro-body reveal delay-1">
+        <p class="large-copy">Адыгея хороша не одной «главной достопримечательностью», а быстрым переключением пейзажей: утром — буковый лес, днём — каменный каньон, вечером — тихий берег Белой.</p>
+        <div class="benefit-grid">
+          <article>
+            <span class="benefit-no">01</span>
+            <h3>Ближе, чем кажется</h3>
+            <p>Из Краснодара до Даховской — примерно 3–3,5 часа без больших пробок. Первый день не превращается в один длинный переезд.</p>
+          </article>
+          <article>
+            <span class="benefit-no">02</span>
+            <h3>Активно, но бережно</h3>
+            <p>Основной ритм — 4–10 км пешком в день. Сложные участки можно заменить обзорными точками, канатной дорогой или короткой прогулкой.</p>
+          </article>
+          <article>
+            <span class="benefit-no">03</span>
+            <h3>Комфортная база</h3>
+            <p>Каждый вечер — душ, нормальная кровать и ужин. Без тяжёлых рюкзаков, ночёвок в палатке и ежедневной смены жилья.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="places section" id="places">
+      <div class="places-head reveal">
+        <div class="section-heading">
+          <p class="kicker">Что именно вас ждёт</p>
+          <h2>У каждого места —<br>свой характер</h2>
+        </div>
+        <p>За одну неделю пейзаж меняется почти каждый день: зелёная долина, открытое плато, тесный каньон, холодный водопад и заповедный лес. Здесь не нужно гнаться за километрами — достаточно смотреть по сторонам.</p>
+      </div>
+
+      <div class="place-grid">
+        <article class="place-card place-feature reveal">
+          <div class="place-photo"><img src="../images/guzeripl.jpg" alt="Лесистые горы вокруг Даховской" loading="lazy"><span>База путешествия</span></div>
+          <div class="place-copy">
+            <small>01 · Даховская</small>
+            <h3>Зелёная долина между хребтами</h3>
+            <p>Станица лежит в широкой чаше у Белой, между Уна-Козом и Азиш-Тау. Здесь особенно хороши тихие утра, вид на лесные склоны и прогулка к старому каменному мосту. Главное преимущество — удобная развилка: вверх на Лаго-Наки, южнее в Гузерипль, рядом канатная дорога и каньоны.</p>
+            <div class="place-moment"><b>Лучший момент</b><span>вечер у моста после заселения</span></div>
+          </div>
+        </article>
+
+        <article class="place-card reveal delay-1">
+          <div class="place-photo"><img src="../images/lago-naki.jpg" alt="Горные панорамы хребта Уна-Коз" loading="lazy"><span>Высота без восхождения</span></div>
+          <div class="place-copy"><small>02 · Уна-Коз</small><h3>Панорама с открытой канатной дороги</h3><p>Савранская канатная дорога поднимает из леса на хребет. Наверху — дальние линии Главного Кавказского хребта, карстовые формы, пещеры и тропа к Чёртову Пальцу. Это первый яркий горный день без тяжёлого подъёма пешком.</p><div class="place-moment"><b>Особенность</b><span>наверху ветренее и прохладнее</span></div></div>
+        </article>
+
+        <article class="place-card reveal">
+          <div class="place-photo"><img src="../images/lago-naki.jpg" alt="Альпийские луга плато Лаго-Наки" loading="lazy"><span>Главный простор</span></div>
+          <div class="place-copy"><small>03 · Лаго-Наки</small><h3>Альпийские луга и облака совсем рядом</h3><p>Плато запоминается не одним объектом, а ощущением пространства: мягкие зелёные волны лугов, карстовые воронки и виды в сторону Фишта и Оштена. Лучше приехать утром, когда свет мягче, а грозовая облачность ещё не собралась.</p><div class="place-moment"><b>Особенность</b><span>погода меняется за считанные минуты</span></div></div>
+        </article>
+
+        <article class="place-card reveal delay-1">
+          <div class="place-photo"><img src="../images/granite-canyon.webp" alt="Бурная река Белая в тесном каньоне" loading="lazy"><span>Сила воды</span></div>
+          <div class="place-copy"><small>04 · Хаджохская теснина</small><h3>Белая сжимается между скалами</h3><p>В Каменномостском спокойная река внезапно превращается в грохочущий поток внутри узкого известнякового коридора. Оборудованные площадки позволяют увидеть воду почти сверху — зрелищно, но без сложного треккинга.</p><div class="place-moment"><b>Лучший момент</b><span>утро до экскурсионных групп</span></div></div>
+        </article>
+
+        <article class="place-card reveal">
+          <div class="place-photo"><img src="../images/rufabgo.jpg" alt="Водопад Руфабго в прохладном лесу" loading="lazy"><span>Лесная прохлада</span></div>
+          <div class="place-copy"><small>05 · Водопады Руфабго</small><h3>Каскады, мох и влажные скалы</h3><p>Тропа идёт вдоль ручья через тенистый лес и выводит к водопадам разного характера — от широких каскадов до «Сердца Руфабго» в каменной чаше. В жаркий август это один из самых приятных по микроклимату дней.</p><div class="place-moment"><b>Особенность</b><span>после дождя камни очень скользкие</span></div></div>
+        </article>
+
+        <article class="place-card reveal delay-1">
+          <div class="place-photo"><img src="../images/granite-canyon.webp" alt="Красноватые стены Гранитного каньона и бирюзовая Белая" loading="lazy"><span>Цвет и контраст</span></div>
+          <div class="place-copy"><small>06 · Гранитный каньон</small><h3>Розовый камень и бирюзовая вода</h3><p>Дорога к Гузериплю идёт вдоль красноватых гранитных стен, между которыми шумит Белая. Здесь особенно красив контраст тёплого камня, белой пены и густой зелени. Останавливайтесь только на безопасных площадках.</p><div class="place-moment"><b>Лучший момент</b><span>по пути в Гузерипль, без спешки</span></div></div>
+        </article>
+
+        <article class="place-card reveal">
+          <div class="place-photo"><img src="../images/guzeripl.jpg" alt="Заповедный лес и горы Гузерипля" loading="lazy"><span>Заповедная тишина</span></div>
+          <div class="place-copy"><small>07 · Гузерипль</small><h3>Старые пихты у границы заповедника</h3><p>Посёлок окружён лесом и служит воротами Кавказского заповедника. Здесь стоит зайти в музей природы, увидеть дольмен и выбрать короткую прогулку у кордона. Атмосфера спокойнее, чем у самых популярных объектов Каменномостского.</p><div class="place-moment"><b>Особенность</b><span>маршруты и пропуска проверять заранее</span></div></div>
+        </article>
+
+        <article class="place-card reveal delay-1">
+          <div class="place-photo"><img src="../images/granite-canyon.webp" alt="Горная река Белая на участке для рафтинга" loading="lazy"><span>Мягкое приключение</span></div>
+          <div class="place-copy"><small>08 · Рафтинг на Белой</small><h3>Увидеть ущелье с уровня воды</h3><p>Умеренный сплав добавляет поездке драйва, но не требует спортивной подготовки. Хороший организатор выбирает участок по уровню воды, выдаёт шлем и жилет и проводит инструктаж. Просите именно семейный или базовый маршрут.</p><div class="place-moment"><b>Правило</b><span>сложность определяет гид, не реклама</span></div></div>
+        </article>
+
+        <article class="place-card place-wide reveal">
+          <div class="place-photo"><img src="../images/guzeripl.jpg" alt="Тихая горная долина рядом с Хамышками" loading="lazy"><span>День восстановления</span></div>
+          <div class="place-copy"><small>09 · Хамышки</small><h3>Тишина, лес и день без программы</h3><p>Хамышки — более камерная альтернатива Даховской: меньше движения, больше ощущения, что горы стоят прямо за забором. Сюда хорошо приехать на неспешный обед, прогулку по окрестностям и ранний спокойный вечер перед дорогой домой.</p><div class="place-moment"><b>Лучший формат</b><span>гулять без списка обязательных точек</span></div></div>
+        </article>
+      </div>
+      <p class="places-source reveal">Для хребта Уна-Коз: <a href="https://pokolenie.adygheya.gov.ru/tourism/savranskaya-kanatnaya-doroga/" target="_blank" rel="noopener">официальное туристическое описание Савранской канатной дороги ↗</a></p>
+    </section>
+
+    <section class="route section dark-section" id="route">
+      <div class="section-heading reveal">
+        <p class="kicker light">Логистика</p>
+        <h2>Одна дорога —<br>много маршрутов</h2>
+        <p>Базовый сценарий: Краснодар → Майкоп → Каменномостский → Даховская. Из базы — радиальные выезды, без постоянных переездов с чемоданами.</p>
+      </div>
+
+      <div class="route-board reveal delay-1" aria-label="Схема поездки">
+        <div class="route-line" aria-hidden="true"></div>
+        <div class="route-stop start">
+          <span class="route-dot"></span>
+          <div><small>Старт</small><strong>Краснодар</strong><em>утром, с полным баком</em></div>
+        </div>
+        <div class="route-stop middle">
+          <span class="route-dot"></span>
+          <div><small>≈ 3–3,5 часа</small><strong>Даховская</strong><em>удобный узел поездки</em></div>
+        </div>
+        <div class="route-branches">
+          <div class="branch"><span>≈ 40 км*</span><strong>Лаго-Наки</strong><small>плато и обзорные</small></div>
+          <div class="branch"><span>≈ 18 км*</span><strong>Хамышки</strong><small>тишина и лес</small></div>
+          <div class="branch"><span>≈ 45 км*</span><strong>Гузерипль</strong><small>заповедник</small></div>
+        </div>
+        <p class="map-note">*Ориентиры от Даховской. Время важнее километров: горная дорога, остановки и сезонный трафик меняют расчёт.</p>
+      </div>
+
+      <div class="logistics-strip reveal">
+        <div><span>Лучший выезд</span><strong>до 08:00</strong></div>
+        <div><span>Автомобиль</span><strong>обычная легковая</strong></div>
+        <div><span>Запас времени</span><strong>+ 30–45 минут</strong></div>
+        <div><span>Правило гор</span><strong>заправляться заранее</strong></div>
+      </div>
+    </section>
+
+    <section class="week section" id="week">
+      <div class="week-head reveal">
+        <div class="section-heading">
+          <p class="kicker">8–15 августа · 7 ночей</p>
+          <h2>8 дней.<br>8 разных ритмов.</h2>
+        </div>
+        <p>Программа собрана «волной»: после насыщенного дня — более мягкий. Нажмите на день, чтобы увидеть подробности.</p>
+      </div>
+      <div class="date-note reveal">
+        <strong>Важно для ваших дат</strong>
+        <p>Заезд и выезд приходятся на субботу, а 8–9 августа — выходные в пик сезона. Выехать из Краснодара лучше рано; Лаго-Наки и популярные водопады поставить на будни и начинать утром.</p>
+      </div>
+
+      <div class="day-tabs reveal" role="tablist" aria-label="Дни путешествия">
+        <button class="day-tab is-active" role="tab" aria-selected="true" aria-controls="day-panel" data-day="0"><span>08 авг</span><b>Заезд</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="1"><span>09 авг</span><b>Уна-Коз</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="2"><span>10 авг</span><b>Лаго-Наки</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="3"><span>11 авг</span><b>Водопады</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="4"><span>12 авг</span><b>Гузерипль</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="5"><span>13 авг</span><b>Рафтинг</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="6"><span>14 авг</span><b>Тишина</b></button>
+        <button class="day-tab" role="tab" aria-selected="false" aria-controls="day-panel" data-day="7"><span>15 авг</span><b>Домой</b></button>
+      </div>
+
+      <article class="day-panel reveal" id="day-panel" role="tabpanel" tabindex="0" aria-live="polite">
+        <div class="day-visual theme-arrival">
+          <span class="day-index">День 01 · 8 августа</span>
+          <div class="day-landscape" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="day-place">Даховская · каменный мост</p>
+        </div>
+        <div class="day-copy">
+          <div class="day-meta">
+            <span class="load-badge easy">лёгкий</span>
+            <span>3–5 км</span>
+            <span>без набора темпа</span>
+          </div>
+          <p class="day-time">12:00 — 20:00</p>
+          <h3>Приехать. Замедлиться. Настроиться.</h3>
+          <p>Спокойный заезд через Майкоп, заселение и первая прогулка к старому Даховскому мосту или вдоль Белой. Задача дня — не «успеть побольше», а почувствовать место.</p>
+          <ul class="day-list">
+            <li>обед по дороге или после заселения</li>
+            <li>проверка прогноза и статуса маршрутов</li>
+            <li>ранний сон перед первым активным днём</li>
+          </ul>
+          <div class="weather-plan"><span>Если дождь</span><p>Короткая прогулка между осадками, местная кухня и отдых.</p></div>
+        </div>
+      </article>
+      <noscript><p class="noscript-note">JavaScript отключён. Краткая программа: Даховская → Уна-Коз → Лаго-Наки → Руфабго и каньоны → Гузерипль → умеренный рафтинг → возвращение.</p></noscript>
+    </section>
+
+    <section class="load section sand-section" id="load">
+      <div class="section-heading reveal">
+        <p class="kicker">Уровень нагрузки</p>
+        <h2>Движение,<br>после которого легко</h2>
+      </div>
+      <div class="load-content reveal delay-1">
+        <div class="load-scale" aria-label="Шкала нагрузки по дням">
+          <div class="scale-row"><span>Д1</span><div><i style="--level: 28%"></i></div><b>мягко</b></div>
+          <div class="scale-row"><span>Д2</span><div><i style="--level: 66%"></i></div><b>средне</b></div>
+          <div class="scale-row"><span>Д3</span><div><i style="--level: 52%"></i></div><b>умеренно</b></div>
+          <div class="scale-row"><span>Д4</span><div><i style="--level: 60%"></i></div><b>средне</b></div>
+          <div class="scale-row"><span>Д5</span><div><i style="--level: 48%"></i></div><b>умеренно</b></div>
+          <div class="scale-row"><span>Д6</span><div><i style="--level: 58%"></i></div><b>активно</b></div>
+          <div class="scale-row"><span>Д7</span><div><i style="--level: 32%"></i></div><b>отдых</b></div>
+          <div class="scale-row"><span>Д8</span><div><i style="--level: 18%"></i></div><b>домой</b></div>
+        </div>
+        <div class="load-notes">
+          <p class="large-copy">Не спортивный поход. Максимум впечатлений достигается не километрами, а чередованием леса, высоты, воды и отдыха.</p>
+          <div class="mini-note"><strong>Подходит, если</strong><span>вы спокойно ходите 1,5–3 часа с остановками</span></div>
+          <div class="mini-note"><strong>Упростить</strong><span>сократить тропу, выбрать канатную дорогу, убрать второй объект</span></div>
+          <div class="mini-note"><strong>Не геройствовать</strong><span>после дождя, при грозе, боли в коленях или сильной усталости</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stay section" id="stay">
+      <div class="stay-head reveal">
+        <div class="section-heading">
+          <p class="kicker">Где остановиться</p>
+          <h2>Одна база.<br>Два характера.</h2>
+        </div>
+        <div class="stay-switch" role="group" aria-label="Выбор базы">
+          <button class="is-active" data-stay="dakh">Даховская</button>
+          <button data-stay="hamy">Хамышки</button>
+        </div>
+      </div>
+
+      <div class="stay-card reveal" data-stay-card>
+        <div class="stay-picture dakh-picture">
+          <span>База 01</span>
+          <strong>Даховская</strong>
+          <p>между плато и ущельем</p>
+        </div>
+        <div class="stay-info">
+          <p class="stay-verdict">Лучший баланс логистики</p>
+          <h3>Удобнее для первого знакомства</h3>
+          <p>Ближе к развилке на Лаго-Наки, канатной дороге и Каменномостскому. Больше кафе и вариантов размещения, проще перестраивать день по погоде.</p>
+          <div class="stay-pros">
+            <span>+ меньше ежедневных перегонов</span>
+            <span>+ шире выбор жилья</span>
+            <span>− в популярных местах оживлённее</span>
+          </div>
+          <div class="stay-filter">
+            <p>Ищите в описании жилья:</p>
+            <ul>
+              <li>тихий номер не у трассы</li>
+              <li>кондиционер или сетки на окнах</li>
+              <li>парковка на территории</li>
+              <li>завтрак с ранней подачей</li>
+              <li>сушилка для обуви и одежды</li>
+              <li>отмена или перенос брони</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dakh-guide section" id="dakh-guide">
+      <div class="dakh-intro reveal">
+        <div class="section-heading">
+          <p class="kicker">Гид по вашей базе</p>
+          <h2>Даховская:<br>жить красиво и удобно</h2>
+        </div>
+        <div>
+          <p class="large-copy">Для Игоря и Наташи Даховская — лучший центр недели: утром легко уехать в любую сторону, а вечером вернуться к тихому номеру, бассейну и нормальному ужину.</p>
+          <p>В самой станице интересно пройти к старому каменному мосту, посмотреть на слияние рек, подняться по Савранской канатной дороге и просто прогуляться по зелёным улицам с видами на Уна-Коз. Для жилья выбирайте не фасад у трассы, а номер во внутреннем корпусе или отдельный домик с видом на лес.</p>
+        </div>
+      </div>
+
+      <div class="choice-banner reveal">
+        <span>Мой выбор для вас</span>
+        <strong>«Даховская Долина» — если важны тишина и настроение вдвоём. «Даховская Слобода» — если важнее максимум сервиса и предсказуемое питание.</strong>
+        <p>На 8–15 августа проверять наличие лучше сразу: это пиковая неделя сезона.</p>
+      </div>
+
+      <div class="hotel-grid">
+        <article class="hotel-card reveal">
+          <span class="hotel-type">Тихий отдых вдвоём</span>
+          <h3>Даховская Долина</h3>
+          <p>Эко-отель в стороне от основного потока: лесные виды, виллы и номера, термальный бассейн, ресторан и завтрак. Подойдёт, если хочется возвращаться после маршрутов в спокойное, красивое место.</p>
+          <ul><li>попросить номер подальше от общих зон</li><li>уточнить часы бассейна и раннего завтрака</li></ul>
+          <a href="https://dahovskayadolinabaza.ru/" target="_blank" rel="noopener">Официальный сайт ↗</a>
+        </article>
+        <article class="hotel-card hotel-accent reveal delay-1">
+          <span class="hotel-type">Комфорт и полный сервис</span>
+          <h3>Даховская Слобода</h3>
+          <p>Большая ухоженная территория, бассейн, сауна и питание по системе отеля. Удобно, когда не хочется каждый вечер искать кафе. У ресторана есть отдельное меню и терраса с горными видами.</p>
+          <ul><li>выбирать тихий корпус, не у активной зоны</li><li>стол на ужин бронировать заранее</li></ul>
+          <a href="https://www.dah-sl.ru/" target="_blank" rel="noopener">Официальный сайт ↗</a>
+        </article>
+        <article class="hotel-card reveal">
+          <span class="hotel-type">Практичный вариант</span>
+          <h3>Горная Слобода</h3>
+          <p>База на выезде в сторону Гузерипля с большой зелёной территорией, кафе, завтраком и подогреваемым бассейном. Хороший выбор, если приоритет — простая логистика и больше бюджета оставить на активности.</p>
+          <ul><li>проверить расположение конкретного номера</li><li>сверить условия отмены бронирования</li></ul>
+          <a href="https://www.gornaya-sloboda.ru/" target="_blank" rel="noopener">Официальный сайт ↗</a>
+        </article>
+      </div>
+
+      <div class="eat-guide reveal">
+        <div class="eat-title"><p class="kicker">Где питаться</p><h3>Не тратить вечер на поиски</h3><p>Самая удобная схема — завтрак в отеле, вода и лёгкий перекус на маршрут, заранее выбранный ужин после возвращения.</p></div>
+        <div class="eat-list">
+          <article><span>01</span><div><h4>Ресторан «Даховская Слобода»</h4><p>Для красивого спокойного ужина: полноценный ресторан, терраса и виды. Доступен не только гостям отеля; в сезон нужен предварительный звонок.</p><a href="https://dah-sl.ru/restoran/" target="_blank" rel="noopener">Меню и контакты ↗</a></div></article>
+          <article><span>02</span><div><h4>Кафе «Даур»</h4><p>Известно панорамным расположением и подходит для обеда после канатной дороги. Перед поездкой стоит уточнить часы работы и загрузку.</p><a href="https://armola.ru/ese2/5-kafe-daur-adygeja.html" target="_blank" rel="noopener">Описание места ↗</a></div></article>
+          <article><span>03</span><div><h4>Кафе при «Деннице»</h4><p>Удобный домашний вариант в станице. Для гостей базы завтрак заявлен в проживании; возможность прийти со стороны лучше подтвердить по телефону.</p><a href="https://denitsa.ru/kafe/" target="_blank" rel="noopener">Кафе и контакты ↗</a></div></article>
+          <article><span>04</span><div><h4>Ресторан своего отеля</h4><p>После Лаго-Наки или рафтинга это часто лучший сценарий: душ, короткий отдых и ужин без ещё одной поездки. При бронировании уточните национальные блюда и время последнего заказа.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="food section dark-section" id="food">
+      <div class="food-head reveal">
+        <div class="section-heading">
+          <p class="kicker light">Попробовать в Адыгее</p>
+          <h2>Вкус, ради которого<br>хочется вернуться</h2>
+        </div>
+        <p>После прогулки местная кухня особенно хороша: горячая сырная выпечка, насыщенный соус с птицей, свежий сыр и тёплый чай. При заказе спросите, что готовят именно сегодня.</p>
+      </div>
+
+      <div class="food-grid">
+        <article class="food-card reveal">
+          <figure><img src="../images/food-halyuz.jpg" alt="Иллюстративная фотография горячего хьалыжа с адыгейским сыром" loading="lazy"><span>есть горячим</span></figure>
+          <div><small>01 · Сырная классика</small><h3>Хьалыж</h3><p>Тонкий жареный пирожок с адыгейским сыром: хрустящий снаружи и мягкий внутри. Идеален как поздний завтрак или награда после тропы.</p></div>
+        </article>
+        <article class="food-card reveal delay-1">
+          <figure><img src="../images/food-schips.jpg" alt="Иллюстративная фотография щипса с курицей и пастэ" loading="lazy"><span>сытный ужин</span></figure>
+          <div><small>02 · Главное блюдо</small><h3>Щипс с пастэ</h3><p>Густой пряный соус с птицей подают с плотной пшённой или кукурузной пастэ, которая заменяет хлеб. Вкус мягкий, согревающий, с чесноком и адыгейской солью.</p></div>
+        </article>
+        <article class="food-card reveal">
+          <figure><img src="../images/food-cheese.jpg" alt="Иллюстративная фотография свежего и обжаренного адыгейского сыра" loading="lazy"><span>свежий · копчёный · жареный</span></figure>
+          <div><small>03 · Визитная карточка</small><h3>Адыгейский сыр</h3><p>Попробуйте не только свежую головку, но и копчёный сыр или кояж — обжаренный сыр с яйцом. На завтрак особенно хорош с томатами, зеленью и горячей лепёшкой.</p></div>
+        </article>
+        <article class="food-card reveal delay-1">
+          <figure><img src="../images/food-guubat.jpg" alt="Иллюстративная фотография слоёного гуубата с сыром" loading="lazy"><span>к чаю или в дорогу</span></figure>
+          <div><small>04 · Слоёная выпечка</small><h3>Гуубат</h3><p>Хрустящая многослойная выпечка. Часто встречается с сыром; бывает и сладкая версия с орехами и мёдом. Хороший повод заказать две разные и поделиться.</p></div>
+        </article>
+      </div>
+
+      <div class="food-note reveal">
+        <span>Совет для Наташи</span>
+        <p>В первый вечер закажите хьалыж на двоих, а на один из спокойных ужинов — щипс с пастэ. Так знакомство с кухней получится вкусным, но не слишком тяжёлым.</p>
+      </div>
+      <p class="food-credit">Фотографии блюд созданы как фотореалистичные иллюстрации. Справка о кухне: <a href="https://openkitchen.eda.yandex/article/dishes/dishes_stories/schips-chetlibzh-schkhyu-kak-ustroena-adygeyskaya-kukhnya" target="_blank" rel="noopener">«Открытая кухня» ↗</a></p>
+    </section>
+
+    <section class="budget section dark-section" id="budget">
+      <div class="section-heading reveal">
+        <p class="kicker light">Бюджет без ложной точности</p>
+        <h2>Считать сценариями,<br>а не обещаниями</h2>
+        <p>Цены меняются по датам, выходным и загрузке. Поэтому ориентир — структура расходов и уровень комфорта. Перед бронью соберите реальные предложения на ваши даты.</p>
+      </div>
+
+      <div class="budget-layout reveal delay-1">
+        <div class="budget-modes" role="group" aria-label="Сценарий бюджета">
+          <button class="budget-mode" data-budget="simple"><span>01</span><strong>Рационально</strong><small>гостевой дом, часть еды с собой</small></button>
+          <button class="budget-mode is-active" data-budget="balanced"><span>02</span><strong>Сбалансировано</strong><small>уютный отель, кафе + 2 активности</small></button>
+          <button class="budget-mode" data-budget="comfort"><span>03</span><strong>С комфортом</strong><small>лучший номер, гид и запас гибкости</small></button>
+        </div>
+        <div class="budget-chart" aria-live="polite">
+          <div class="donut" style="--stay: 42; --food: 23; --activity: 20; --road: 15"><span><b>100%</b><small>план</small></span></div>
+          <div class="budget-legend">
+            <div><i class="c-stay"></i><span>Жильё</span><b data-share="stay">≈ 42%</b></div>
+            <div><i class="c-food"></i><span>Питание</span><b data-share="food">≈ 23%</b></div>
+            <div><i class="c-activity"></i><span>Активности</span><b data-share="activity">≈ 20%</b></div>
+            <div><i class="c-road"></i><span>Дорога</span><b data-share="road">≈ 15%</b></div>
+          </div>
+          <p class="budget-tip" data-budget-tip>Оптимум для пары: комфортное жильё, завтраки, обычные кафе, рафтинг и одна платная экскурсия или канатная дорога.</p>
+        </div>
+      </div>
+      <div class="budget-rules reveal">
+        <span>Сравните 3–5 вариантов жилья</span>
+        <span>Уточните, что входит в рафтинг</span>
+        <span>Заложите резерв 10–15%</span>
+        <span>Не оплачивайте «горный трансфер» без маршрута</span>
+      </div>
+    </section>
+
+    <section class="checklist section" id="checklist">
+      <div class="checklist-card reveal">
+        <div class="checklist-intro">
+          <p class="kicker">Что взять</p>
+          <h2>Сухие ноги.<br>Тёплый слой.<br>Свободные руки.</h2>
+          <p>Отмечайте собранное — список сохранится на этом устройстве.</p>
+          <div class="pack-progress"><span><i data-pack-bar></i></span><b data-pack-count>0 / 12</b></div>
+        </div>
+        <div class="pack-list" data-pack-list>
+          <label><input type="checkbox" value="shoes"><span>Треккинговые кроссовки с протектором</span></label>
+          <label><input type="checkbox" value="rain"><span>Лёгкая мембранная куртка / дождевик</span></label>
+          <label><input type="checkbox" value="warm"><span>Флиска или тёплый второй слой</span></label>
+          <label><input type="checkbox" value="bag"><span>Рюкзак 15–25 л и гермопакет</span></label>
+          <label><input type="checkbox" value="water"><span>Бутылка воды на каждого</span></label>
+          <label><input type="checkbox" value="sun"><span>SPF, очки и головной убор</span></label>
+          <label><input type="checkbox" value="med"><span>Личная аптечка и репеллент</span></label>
+          <label><input type="checkbox" value="power"><span>Пауэрбанк и кабели</span></label>
+          <label><input type="checkbox" value="offline"><span>Офлайн-карты района</span></label>
+          <label><input type="checkbox" value="raft"><span>Купальники и сухой комплект для рафтинга</span></label>
+          <label><input type="checkbox" value="poles"><span>Треккинговые палки по желанию</span></label>
+          <label><input type="checkbox" value="cash"><span>Наличные на случай слабой связи</span></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety section" id="safety">
+      <div class="section-heading reveal">
+        <p class="kicker">Безопасность</p>
+        <h2>Погода меняет план.<br>Не поездку.</h2>
+      </div>
+      <div class="risk-grid reveal delay-1">
+        <article class="risk-card risk-main">
+          <span class="risk-icon">⌁</span>
+          <h3>Гроза и ливень</h3>
+          <p>Не выходить на открытое плато и к руслам ручьёв при грозовом прогнозе. После сильного дождя каньоны и лесные тропы могут стать скользкими.</p>
+          <strong>Решение: стартовать рано и держать план Б.</strong>
+        </article>
+        <article class="risk-card">
+          <span class="risk-icon">◌</span>
+          <h3>Маршруты заповедника</h3>
+          <p>Статусы и правила доступа меняются из-за снега, паводка и восстановительных работ. Нужные участки и пропуска проверяйте накануне.</p>
+        </article>
+        <article class="risk-card">
+          <span class="risk-icon">≈</span>
+          <h3>Рафтинг</h3>
+          <p>Только с организатором, который выдаёт шлем и спасжилет, проводит инструктаж и меняет участок по уровню воды. Сообщите о здоровье заранее.</p>
+        </article>
+        <article class="risk-card">
+          <span class="risk-icon">⌁</span>
+          <h3>Связь и маршрут</h3>
+          <p>Скачайте офлайн-карту, сообщайте хозяевам жилья маршрут и время возврата. Для длинных и удалённых выходов заранее зарегистрируйте группу в МЧС.</p>
+        </article>
+      </div>
+      <div class="source-links reveal">
+        <p><strong>Проверить перед выездом:</strong> официальные статусы маршрутов и оперативные предупреждения.</p>
+        <div>
+          <a href="https://www.kavkazzapoved.ru/" target="_blank" rel="noopener">Кавказский заповедник ↗</a>
+          <a href="https://01.mchs.gov.ru/deyatelnost/poleznaya-informaciya/registraciya-turisticheskih-grupp" target="_blank" rel="noopener">МЧС Адыгеи ↗</a>
+          <a href="https://pokolenie.adygheya.gov.ru/tourism/" target="_blank" rel="noopener">Туризм Адыгеи ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-sun" aria-hidden="true"></div>
+      <div class="final-copy reveal">
+        <p class="eyebrow"><span>Игорь + Наташа</span><b></b><span>8–15 августа</span></p>
+        <h2>Не покорять горы.<br><em>Побыть среди них.</em></h2>
+        <p>Семь ночей в Даховской, день в Хамышках и Гузерипле, плато Лаго-Наки, вода, лес и ритм, в котором остаются силы на разговоры вечером.</p>
+        <a class="button button-primary" href="#week">Вернуться к маршруту <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="final-ridges" aria-hidden="true"><i></i><i></i><i></i></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark" aria-hidden="true">▲</span><span>Адыгея <i>на двоих</i></span></div>
+    <p>Маршрут-концепция · условия на местности проверяются перед каждым выходом</p>
+    <p>Краснодар → горная Адыгея</p>
+  </footer>
+</body>
+</html>
