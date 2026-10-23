@@ -244,7 +244,8 @@ function showShot(i) {
   lbImg.alt = shots[shot].alt;
   lbCap.textContent = `${shots[shot].cap} · ${shot + 1} из ${shots.length}`;
 }
-$$('.g-item').forEach((btn, i) => btn.addEventListener('click', () => {
+$$('.g-item, .stay-photo').forEach(btn => btn.addEventListener('click', () => {
+  const i = Number(btn.dataset.index);
   showShot(i);
   if (typeof lightbox.showModal === 'function') lightbox.showModal();
   else lightbox.setAttribute('open', '');
