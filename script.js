@@ -69,10 +69,37 @@ startSlides();
 const SEASONS = { spring: 'весна', summer: 'лето', autumn: 'осень', winter: 'зима' };
 const ALL = ['spring', 'summer', 'autumn', 'winter'];
 
+const PHOTOS = [
+  ['hadzhokh', 'hadzhokh', 'Хаджохская теснина', 'Бирюзовая вода Хаджохской теснины между светлыми скалами'],
+  ['hadzhokh-flowers', 'hadzhokh', 'Осенние цветы над порогами', 'Жёлтые цветы на краю каньона, внизу бурлит бирюзовая вода'],
+  ['hadzhokh-river', 'hadzhokh', 'Белая и камень посреди реки', 'Спокойная Белая с одиноким камнем посреди русла'],
+  ['hadzhokh-duckweed', 'hadzhokh', 'Ряска в тихой заводи', 'Ярко-зелёная ряска на тёмной воде'],
+  ['rufabgo-fall', 'rufabgo', 'Водопад в каменной чаше', 'Водопад Руфабго падает в каменную чашу со слоистыми стенами'],
+  ['rufabgo-fall2', 'rufabgo', 'Ещё один водопад Руфабго', 'Широкий водопад среди замшелых скал'],
+  ['rufabgo-cairns', 'rufabgo', 'Каменные пирамидки у ручья', 'Сотни каменных пирамидок на берегу ручья среди осенних листьев'],
+  ['bridge-to-falls', 'rufabgo', 'Белая с моста к водопадам', 'Бурная Белая с моста по дороге к водопадам Руфабго'],
+  ['hotel-window', 'dakh', 'Утро в «Аммоните»: вид из окна', 'Вид из окна номера на осенний склон и скалы хребта'],
+  ['balloon', 'dakh', 'Воздушный шар над долиной', 'Разноцветный воздушный шар над долиной на фоне осенней горы'],
+  ['una-koz-view', 'unakoz', 'Хребет Уна-Коз', 'Осенний лес и белые скалы хребта, вдали Главный Кавказский хребет'],
+  ['una-koz-arch', 'unakoz', 'Каменная арка', 'Скальная арка на Уна-Козе, сквозь неё видна долина'],
+  ['unakoz-canyon', 'unakoz', 'Долина Белой с хребта', 'Вид с хребта на долину Белой и белые скалы вдали'],
+  ['unakoz-sunset', 'unakoz', 'Солнце над долиной', 'Солнце за ветвями дуба, внизу станица и река'],
+  ['unakoz-cliffs', 'unakoz', 'Скалы в вечернем свете', 'Известняковые скалы и пёстрый осенний лес, вдали горы'],
+  ['granite-canyon-ours', 'granite', 'Гранитный каньон', 'Слоистые серые скалы Гранитного каньона и река Белая'],
+  ['belaya', '', 'Река Белая', 'Река Белая в скалистом русле среди осеннего леса'],
+  ['lago-bench', 'lago', '«Горы в сердце, сердце в горах»', 'Скамейка с надписью над плато Лаго-Наки'],
+  ['lago-natasha', 'lago', 'Наташа и горы', 'Наташа смотрит на осенние хребты'],
+  ['lago-panorama', 'lago', 'Главный Кавказский хребет', 'Панорама осенних хребтов до горизонта'],
+  ['lago-plateau', 'lago', 'Луга плато', 'Луга плато Лаго-Наки и пихтовый лес под скалой с соснами'],
+  ['lago-valley', 'lago', 'Пихты и жёлтые клёны', 'Вид со скалы на пихтовый лес с жёлтыми пятнами клёнов'],
+  ['lago-branches', 'lago', 'Горы сквозь листву', 'Горы вдали в рамке из жёлтых осенних веток']
+].map(([id, place, cap, alt]) => ({ id, place, cap, alt, src: `images/trip/${id}.jpg` }));
+const photoSrc = id => `images/trip/${id}.jpg`;
+
 const stops = [
   {
     id: 'hadzhokh', name: 'Хаджохская теснина', short: 'Хаджох', place: 'Каменномостский',
-    imgs: ['images/trip/hadzhokh.jpg'], cap: 'Наше фото',
+    imgs: ['hadzhokh', 'hadzhokh-flowers', 'hadzhokh-river', 'hadzhokh-duckweed'].map(photoSrc), cap: 'Наши фото',
     text: 'Белая прорезала известняк на глубину до 40 метров. Сверху смотришь на бирюзовую воду, которая исчезает в гроте под скалой. Нам повезло с солнцем: цвет воды был точно как на фото.',
     best: 'Бирюзовая вода и подвесные мостики над каньоном.',
     next: 'Приехать весной, когда воды больше и она грохочет.',
@@ -80,15 +107,15 @@ const stops = [
   },
   {
     id: 'rufabgo', name: 'Водопады Руфабго', short: 'Руфабго', place: 'Каменномостский',
-    imgs: ['images/trip/rufabgo-fall.jpg', 'images/trip/bridge-to-falls.jpg'], cap: 'Наши фото',
-    text: 'Сначала мост через бурную Белую, где справа в неё срывается ручей Руфабго. Дальше тропа идёт через буковый лес к водопаду в каменной чаше со слоистыми, как страницы книги, стенами.',
-    best: 'Вид с моста на пороги и слоистые стены чаши.',
+    imgs: ['rufabgo-fall', 'rufabgo-fall2', 'rufabgo-cairns', 'bridge-to-falls'].map(photoSrc), cap: 'Наши фото',
+    text: 'Сначала мост через бурную Белую, где справа в неё срывается ручей Руфабго. Дальше тропа идёт через буковый лес от водопада к водопаду. У ручья целый городок каменных пирамидок, которые оставляют путешественники.',
+    best: 'Слоистые стены каменной чаши и сотни пирамидок у воды.',
     next: 'Дойти до дальних водопадов выше по ущелью.',
     x: 426, y: 160, dur: '2–2,5 часа', effort: 'средне', seasons: ['spring', 'summer', 'autumn']
   },
   {
     id: 'dakh', name: 'Даховская и старый мост', short: 'Даховская', place: 'Наша база',
-    imgs: ['images/trip/hotel-window.jpg'], cap: 'Наше фото: вид из окна',
+    imgs: ['hotel-window', 'balloon'].map(photoSrc), cap: 'Наши фото',
     text: 'Жили в Даховской, в отеле «Аммонит». Утром из окна видны осенний склон и белые скалы хребта. Вечером гуляли по станице к старому каменному мосту.',
     best: 'Утренний свет на подоконнике и скалы за окном.',
     next: 'Прийти к мосту на рассвете, пока над рекой туман.',
@@ -96,15 +123,15 @@ const stops = [
   },
   {
     id: 'unakoz', name: 'Савранская канатная дорога', short: 'Уна-Коз', place: 'Хребет Уна-Коз',
-    imgs: ['images/trip/una-koz-view.jpg', 'images/trip/una-koz-arch.jpg'], cap: 'Наши фото',
-    text: 'Подъём над жёлто-оранжевым лесом. Наверху белые скалы, каменная арка, сквозь которую видна долина, и вдалеке снежные вершины Главного Кавказского хребта.',
-    best: 'Арка в скале с видом на долину Белой.',
+    imgs: ['una-koz-view', 'una-koz-arch', 'unakoz-canyon', 'unakoz-sunset', 'unakoz-cliffs'].map(photoSrc), cap: 'Наши фото',
+    text: 'Подъём над жёлто-оранжевым лесом. Наверху гуляли по хребту: белые скалы, каменная арка, сквозь которую видна долина, дубы над обрывом и вечернее солнце над станицей. Вдалеке видны вершины Главного Кавказского хребта.',
+    best: 'Закатный свет на скалах и долина Белой с высоты.',
     next: 'Пройти тропу к Чёртову Пальцу целиком.',
     x: 400, y: 232, dur: '2–3 часа', effort: 'легко', seasons: ALL
   },
   {
     id: 'granite', name: 'Гранитный каньон', short: 'Каньон', place: 'Дорога на Гузерипль',
-    imgs: ['images/trip/granite-canyon-ours.jpg'], cap: 'Наше фото',
+    imgs: ['granite-canyon-ours'].map(photoSrc), cap: 'Наше фото',
     text: 'По дороге в Гузерипль Белая течёт между слоистыми серыми скалами, отполированными водой. Смотрели на каньон с моста: внизу пороги и бирюзовая вода.',
     best: 'Каменные «волны» скал и шум воды внизу.',
     next: 'Спуститься к воде на безопасной площадке.',
@@ -120,8 +147,8 @@ const stops = [
   },
   {
     id: 'lago', name: 'Плато Лаго-Наки', short: 'Лаго-Наки', place: 'Высота около 2000 м',
-    imgs: ['images/trip/lago-bench.jpg', 'images/trip/lago-plateau.jpg'], cap: 'Наши фото',
-    text: 'Доехали по серпантину до плато и погуляли недалеко от стоянки. Сосны на скалах, рыжие луга до горизонта и скамейка с надписью «Горы в сердце, сердце в горах». За кордон в этот раз не пошли, это главная цель на следующую поездку.',
+    imgs: ['lago-bench', 'lago-natasha', 'lago-panorama', 'lago-plateau', 'lago-valley', 'lago-branches'].map(photoSrc), cap: 'Наши фото',
+    text: 'Доехали по серпантину до плато и погуляли недалеко от стоянки. Сосны на скалах, рыжие луга, жёлтые клёны среди пихт и панорама Главного Кавказского хребта до горизонта. А ещё скамейка с надписью «Горы в сердце, сердце в горах». За кордон в этот раз не пошли, это главная цель на следующую поездку.',
     best: 'Скамейка над обрывом и простор лугов.',
     next: 'Пройти за кордон: луга, воронки, вид на Оштен и Фишт.',
     x: 135, y: 554, dur: '1–2 часа', effort: 'легко', seasons: ['summer', 'autumn']
@@ -246,30 +273,62 @@ $('[data-stage-fwd]').addEventListener('click', () => showStep(stepIndex + 1));
 addSwipe($('.stage-photo'), dir => showStep(stepIndex + dir));
 showStep(0);
 
-/* ---------- Gallery lightbox ---------- */
+/* ---------- Gallery with filter and lightbox ---------- */
+const gallery = $('[data-gallery]');
+const galleryFilter = $('[data-gallery-filter]');
 const lightbox = $('[data-lightbox]');
 const lbImg = $('[data-lb-img]');
 const lbCap = $('[data-lb-cap]');
-const shots = $$('.g-item').map(btn => {
-  const img = $('img', btn);
-  return { src: img.getAttribute('src'), alt: img.alt, cap: $('span', btn).textContent };
-});
+const placeNames = Object.fromEntries(stops.map(s => [s.id, s.short]));
+let galleryPlace = 'all';
+let shots = PHOTOS;
 let shot = 0;
+
+galleryFilter.innerHTML = [['all', 'Все', PHOTOS.length], ...stops
+  .map(s => [s.id, s.short, PHOTOS.filter(p => p.place === s.id).length])
+  .filter(([, , n]) => n > 0)]
+  .map(([id, name, n]) => `<button type="button" data-place="${id}" aria-pressed="${id === 'all'}">${name}<span>${n}</span></button>`).join('');
+
+function renderGallery() {
+  shots = galleryPlace === 'all' ? PHOTOS : PHOTOS.filter(p => p.place === galleryPlace);
+  gallery.innerHTML = shots.map((p, i) => `
+    <button class="g-item" type="button" data-shot="${i}" style="animation-delay:${Math.min(i, 12) * 30}ms">
+      <img src="${p.src}" alt="${p.alt}" loading="lazy">
+      <span>${p.cap}${galleryPlace === 'all' && placeNames[p.place] ? ` · ${placeNames[p.place]}` : ''}</span>
+    </button>`).join('');
+  $$('button', galleryFilter).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.place === galleryPlace)));
+}
+galleryFilter.addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if (!btn) return;
+  galleryPlace = btn.dataset.place;
+  renderGallery();
+});
+gallery.addEventListener('click', e => {
+  const btn = e.target.closest('.g-item');
+  if (btn) openLightbox(Number(btn.dataset.shot));
+});
+renderGallery();
+
 function showShot(i) {
   shot = (i + shots.length) % shots.length;
   lbImg.src = shots[shot].src;
   lbImg.alt = shots[shot].alt;
   lbCap.textContent = `${shots[shot].cap} · ${shot + 1} из ${shots.length}`;
 }
-$$('.g-item, .stay-photo').forEach(btn => btn.addEventListener('click', () => {
-  const i = Number(btn.dataset.index);
+function openLightbox(i) {
   showShot(i);
   if (typeof lightbox.showModal === 'function') lightbox.showModal();
   else lightbox.setAttribute('open', '');
-}));
+}
 function closeLightbox() {
   if (typeof lightbox.close === 'function') lightbox.close(); else lightbox.removeAttribute('open');
 }
+$$('[data-photo]').forEach(btn => btn.addEventListener('click', () => {
+  galleryPlace = 'all';
+  renderGallery();
+  openLightbox(PHOTOS.findIndex(p => p.id === btn.dataset.photo));
+}));
 $('[data-lb-close]').addEventListener('click', closeLightbox);
 $('[data-lb-prev]').addEventListener('click', () => showShot(shot - 1));
 $('[data-lb-next]').addEventListener('click', () => showShot(shot + 1));
