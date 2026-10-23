@@ -72,7 +72,7 @@ const ALL = ['spring', 'summer', 'autumn', 'winter'];
 const stops = [
   {
     id: 'hadzhokh', name: 'Хаджохская теснина', short: 'Хаджох', place: 'Каменномостский',
-    img: 'images/trip/hadzhokh.jpg', cap: 'Наше фото',
+    imgs: ['images/trip/hadzhokh.jpg'], cap: 'Наше фото',
     text: 'Белая прорезала известняк на глубину до 40 метров. Сверху смотришь на бирюзовую воду, которая исчезает в гроте под скалой. Нам повезло с солнцем: цвет воды был точно как на фото.',
     best: 'Бирюзовая вода и подвесные мостики над каньоном.',
     next: 'Приехать весной, когда воды больше и она грохочет.',
@@ -80,41 +80,49 @@ const stops = [
   },
   {
     id: 'rufabgo', name: 'Водопады Руфабго', short: 'Руфабго', place: 'Каменномостский',
-    img: 'images/trip/rufabgo-fall.jpg', cap: 'Наше фото',
-    text: 'Тропа идёт через буковый лес вдоль ручья. Водопад падает в каменную чашу со слоистыми, как страницы книги, стенами. После дождей вода мутная, зато шумит сильнее.',
-    best: 'Слоистые стены чаши и папоротники на скалах.',
+    imgs: ['images/trip/rufabgo-fall.jpg', 'images/trip/bridge-to-falls.jpg'], cap: 'Наши фото',
+    text: 'Сначала мост через бурную Белую, где справа в неё срывается ручей Руфабго. Дальше тропа идёт через буковый лес к водопаду в каменной чаше со слоистыми, как страницы книги, стенами.',
+    best: 'Вид с моста на пороги и слоистые стены чаши.',
     next: 'Дойти до дальних водопадов выше по ущелью.',
     x: 426, y: 160, dur: '2–2,5 часа', effort: 'средне', seasons: ['spring', 'summer', 'autumn']
   },
   {
-    id: 'dakh', name: 'Старый каменный мост', short: 'Мост', place: 'Даховская',
-    img: 'images/trip/bridge-river.jpg', cap: 'Наше фото',
-    text: 'Мы жили в Даховской, в отеле «Аммонит». Вечером гуляли по станице. Под мостом каменное русло, отполированное водой до серебристого блеска. Лучшее место, чтобы просто постоять и послушать реку.',
-    best: 'Тишина вечером и шум воды под ногами.',
-    next: 'Прийти на рассвете, пока над рекой туман.',
+    id: 'dakh', name: 'Даховская и старый мост', short: 'Даховская', place: 'Наша база',
+    imgs: ['images/trip/hotel-window.jpg'], cap: 'Наше фото: вид из окна',
+    text: 'Жили в Даховской, в отеле «Аммонит». Утром из окна видны осенний склон и белые скалы хребта. Вечером гуляли по станице к старому каменному мосту.',
+    best: 'Утренний свет на подоконнике и скалы за окном.',
+    next: 'Прийти к мосту на рассвете, пока над рекой туман.',
     x: 442, y: 270, dur: '30–60 минут', effort: 'легко', seasons: ALL
   },
   {
     id: 'unakoz', name: 'Савранская канатная дорога', short: 'Уна-Коз', place: 'Хребет Уна-Коз',
-    img: 'images/trip/una-koz-view.jpg', cap: 'Наше фото',
+    imgs: ['images/trip/una-koz-view.jpg', 'images/trip/una-koz-arch.jpg'], cap: 'Наши фото',
     text: 'Подъём над жёлто-оранжевым лесом. Наверху белые скалы, каменная арка, сквозь которую видна долина, и вдалеке снежные вершины Главного Кавказского хребта.',
     best: 'Арка в скале с видом на долину Белой.',
     next: 'Пройти тропу к Чёртову Пальцу целиком.',
     x: 400, y: 232, dur: '2–3 часа', effort: 'легко', seasons: ALL
   },
   {
+    id: 'granite', name: 'Гранитный каньон', short: 'Каньон', place: 'Дорога на Гузерипль',
+    imgs: ['images/trip/granite-canyon-ours.jpg'], cap: 'Наше фото',
+    text: 'По дороге в Гузерипль Белая течёт между слоистыми серыми скалами, отполированными водой. Смотрели на каньон с моста: внизу пороги и бирюзовая вода.',
+    best: 'Каменные «волны» скал и шум воды внизу.',
+    next: 'Спуститься к воде на безопасной площадке.',
+    x: 387, y: 410, dur: '30–60 минут', effort: 'легко', seasons: ALL
+  },
+  {
     id: 'guzeripl', name: 'Кордон Гузерипль', short: 'Гузерипль', place: 'Кавказский заповедник',
-    img: 'images/guzeripl.jpg', cap: 'Иллюстрация',
-    text: 'Ворота Кавказского заповедника. Зашли в музей природы, посмотрели зубров в вольере и осмотрели дольмен, которому несколько тысяч лет. По дороге вдоль Белой открывается Гранитный каньон.',
+    imgs: ['images/guzeripl.jpg'], cap: 'Иллюстрация',
+    text: 'Ворота Кавказского заповедника. Зашли в музей природы, посмотрели зубров в вольере и осмотрели дольмен, которому несколько тысяч лет.',
     best: 'Зубры совсем рядом и древний дольмен в лесу.',
     next: 'Пройти по одной из троп заповедника за кордоном.',
     x: 324, y: 738, dur: '2–3 часа', effort: 'легко', seasons: ALL
   },
   {
     id: 'lago', name: 'Плато Лаго-Наки', short: 'Лаго-Наки', place: 'Высота около 2000 м',
-    img: 'images/lago-naki.jpg', cap: 'Иллюстрация',
-    text: 'Доехали по серпантину до плато и погуляли недалеко от стоянки. Простор, ветер и облака на уровне глаз. За кордон в этот раз не пошли, это главная цель на следующую поездку.',
-    best: 'Ощущение простора после лесных ущелий.',
+    imgs: ['images/trip/lago-bench.jpg', 'images/trip/lago-plateau.jpg'], cap: 'Наши фото',
+    text: 'Доехали по серпантину до плато и погуляли недалеко от стоянки. Сосны на скалах, рыжие луга до горизонта и скамейка с надписью «Горы в сердце, сердце в горах». За кордон в этот раз не пошли, это главная цель на следующую поездку.',
+    best: 'Скамейка над обрывом и простор лугов.',
     next: 'Пройти за кордон: луга, воронки, вид на Оштен и Фишт.',
     x: 135, y: 554, dur: '1–2 часа', effort: 'легко', seasons: ['summer', 'autumn']
   }
@@ -126,9 +134,6 @@ const ideas = [
     dur: 1, effort: 'средне', seasons: ['summer', 'autumn'] },
   { id: 'azish', name: 'Большая Азишская пещера', img: null, x: 166, y: 482, label: 'Азишская пещера',
     text: 'Экскурсия с гидом по залам со сталактитами. Внутри +6…+8° круглый год, так что подходит для любой погоды.',
-    dur: 0.5, effort: 'легко', seasons: ALL },
-  { id: 'granite', name: 'Гранитный каньон', img: 'images/granite-canyon.webp', x: 387, y: 410, label: 'Гранитный каньон',
-    text: 'Розовый гранит и бирюзовая Белая по дороге в Гузерипль. В следующий раз остановиться на площадке и спуститься к воде.',
     dur: 0.5, effort: 'легко', seasons: ALL },
   { id: 'guzeripl-trail', name: 'Тропы заповедника в Гузерипле', img: 'images/guzeripl.jpg', x: 296, y: 790, label: 'Тропы заповедника', anchor: 'end',
     text: 'Музей, зубров и дольмен мы уже видели. Дальше идёт лесная тропа заповедника, например к Партизанской поляне. Нужен пропуск, статус маршрута проверять на сайте заповедника.',
@@ -158,10 +163,12 @@ if (countEl) countEl.textContent = ideas.length;
 
 /* ---------- Plan state ---------- */
 const STORE = 'adygea-plan-v1';
-let state = { season: 'summer', chosen: ['lago-beyond', 'granite', 'azish'] };
+let state = { season: 'summer', chosen: ['lago-beyond', 'guzeripl-trail', 'azish'] };
 try {
   const saved = JSON.parse(localStorage.getItem(STORE));
-  if (saved && Array.isArray(saved.chosen) && SEASONS[saved.season]) state = saved;
+  if (saved && Array.isArray(saved.chosen) && SEASONS[saved.season]) {
+    state = { season: saved.season, chosen: saved.chosen.filter(id => ideas.some(i => i.id === id)) };
+  }
 } catch (e) { /* storage unavailable */ }
 function save() {
   try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* ignore */ }
@@ -199,7 +206,7 @@ function showStep(i, focus = false) {
     b.classList.toggle('done', n < stepIndex);
   });
   if (focus) stepButtons[stepIndex].focus();
-  bar.style.width = `${(stepIndex / (stops.length - 1)) * 83.33}%`;
+  bar.style.width = `${(stepIndex / (stops.length - 1)) * 85.72}%`;
   $('#stage-panel').setAttribute('aria-labelledby', `step-${s.id}`);
   $('[data-stage-index]').textContent = `${String(stepIndex + 1).padStart(2, '0')} / ${String(stops.length).padStart(2, '0')} · ${s.place}`;
   $('[data-stage-title]').textContent = s.name;
@@ -207,16 +214,26 @@ function showStep(i, focus = false) {
   $('[data-stage-best]').textContent = s.best;
   $('[data-stage-next]').textContent = s.next;
   $('[data-stage-cap]').textContent = s.cap;
-  if (stageImg.getAttribute('src') !== s.img) {
+  const thumbs = $('[data-stage-thumbs]');
+  thumbs.innerHTML = s.imgs.length > 1 ? s.imgs.map((src, n) =>
+    `<button type="button" aria-label="Фото ${n + 1}" aria-pressed="${n === 0}"><img src="${src}" alt=""></button>`).join('') : '';
+  $$('button', thumbs).forEach((btn, n) => btn.addEventListener('click', () => {
+    $$('button', thumbs).forEach((b, k) => b.setAttribute('aria-pressed', String(k === n)));
+    swapStageImg(s.imgs[n], s.name);
+  }));
+  swapStageImg(s.imgs[0], s.name);
+}
+function swapStageImg(src, name) {
+  if (stageImg.getAttribute('src') !== src) {
     stageImg.classList.add('is-swapping');
     setTimeout(() => {
-      stageImg.src = s.img;
-      stageImg.alt = s.name;
+      stageImg.src = src;
+      stageImg.alt = name;
       stageImg.onload = () => stageImg.classList.remove('is-swapping');
       if (stageImg.complete) stageImg.classList.remove('is-swapping');
     }, reduceMotion ? 0 : 220);
   } else {
-    stageImg.alt = s.name;
+    stageImg.alt = name;
   }
 }
 stepButtons.forEach((b, i) => b.addEventListener('click', () => showStep(i)));
@@ -267,7 +284,7 @@ addSwipe(lightbox, dir => showShot(shot + dir));
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const pinsLayer = $('[data-pins]');
 const mapItems = [
-  ...stops.map(s => ({ ...s, kind: 'visited', label: s.short === 'Мост' ? 'Даховская' : s.short })),
+  ...stops.map(s => ({ ...s, kind: 'visited', label: s.id === 'granite' ? 'Гранитный каньон' : s.short })),
   ...ideas.filter(i => i.x).map(i => ({ ...i, kind: 'next' }))
 ];
 const leftLabels = new Set(['unakoz']);
@@ -305,7 +322,7 @@ function selectPin(id) {
   const item = mapItems.find(m => m.id === id);
   $$('.pin', pinsLayer).forEach(p => p.classList.toggle('active', p.dataset.id === id));
   const panelImg = $('[data-panel-img]');
-  panelImg.src = item.img || 'images/trip/una-koz-view.jpg';
+  panelImg.src = (item.imgs ? item.imgs[0] : item.img) || 'images/trip/una-koz-view.jpg';
   panelImg.alt = item.name;
   const status = $('[data-panel-status]');
   status.textContent = item.kind === 'visited' ? 'Были в октябре 2026' : 'В следующий раз';

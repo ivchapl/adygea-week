@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0f3a35">
-  <meta name="description" content="Игорь и Наташа в горной Адыгее, 10–12 октября 2026: Хаджохская теснина, водопады Руфабго, Уна-Коз, Даховская, Гузерипль, Лаго-Наки. Наши фото, кухня и план следующей поездки.">
+  <meta name="description" content="Игорь и Наташа в горной Адыгее, 10–12 октября 2026: Хаджохская теснина, водопады Руфабго, Уна-Коз, Даховская, Гранитный каньон, Гузерипль, Лаго-Наки. Наши фото, кухня и план следующей поездки.">
   <meta property="og:title" content="Адыгея на двоих">
   <meta property="og:description" content="Три осенних дня у реки Белой и план, куда вернуться.">
   <meta property="og:image" content="https://ivchapl.github.io/adygea-week/images/trip/una-koz-view.jpg">
@@ -41,6 +41,7 @@
         <img src="images/trip/hadzhokh.jpg" alt="" data-coord="44.30° N · 40.19° E" data-place="Хаджохская теснина">
         <img src="images/trip/belaya.jpg" alt="" data-coord="44.23° N · 40.20° E" data-place="Река Белая">
         <img src="images/trip/una-koz-arch.jpg" alt="" data-coord="44.24° N · 40.18° E" data-place="Скалы Уна-Коза">
+        <img src="images/trip/lago-bench.jpg" alt="" data-coord="44.09° N · 40.01° E" data-place="Плато Лаго-Наки">
       </div>
       <div class="hero-shade"></div>
       <div class="hero-inner">
@@ -60,6 +61,7 @@
           <button type="button" aria-label="Фото 2" aria-pressed="false"></button>
           <button type="button" aria-label="Фото 3" aria-pressed="false"></button>
           <button type="button" aria-label="Фото 4" aria-pressed="false"></button>
+          <button type="button" aria-label="Фото 5" aria-pressed="false"></button>
         </div>
       </div>
     </section>
@@ -67,16 +69,16 @@
     <!-- STATS -->
     <section class="stats" aria-label="Поездка в цифрах">
       <div><b>3</b><span>дня в горах</span></div>
-      <div><b>6</b><span>мест увидели</span></div>
-      <div><b>4</b><span>блюда за одним столом</span></div>
-      <div><b data-ideas-count>10</b><span>идей на следующий раз</span></div>
+      <div><b>7</b><span>мест увидели</span></div>
+      <div><b>7</b><span>блюд и чай на травах</span></div>
+      <div><b data-ideas-count>9</b><span>идей на следующий раз</span></div>
     </section>
 
     <!-- ROUTE STEPPER -->
     <section class="route section" id="route" aria-labelledby="route-title">
       <div class="section-head reveal">
         <p class="kicker">Где мы были</p>
-        <h2 id="route-title">Шесть остановок вдоль Белой</h2>
+        <h2 id="route-title">Семь остановок вдоль Белой</h2>
         <p>Нажмите на остановку или листайте стрелками. Маршрут идёт с севера на юг: от Каменномостского до заповедника и плато.</p>
       </div>
 
@@ -86,6 +88,7 @@
           <figure class="stage-photo">
             <img data-stage-img src="images/trip/hadzhokh.jpg" alt="">
             <figcaption data-stage-cap></figcaption>
+            <div class="stage-thumbs" data-stage-thumbs></div>
           </figure>
           <div class="stage-copy" role="tabpanel" id="stage-panel">
             <p class="stage-index mono" data-stage-index></p>
@@ -112,14 +115,17 @@
         <p>Нажмите на снимок, чтобы открыть его крупно. Листать можно стрелками или свайпом.</p>
       </div>
       <div class="gallery-grid">
-        <button class="g-item g-tall" type="button" data-index="0"><img src="images/trip/hadzhokh.jpg" alt="Бирюзовая вода Хаджохской теснины между светлыми скалами" loading="lazy"><span>Хаджохская теснина</span></button>
-        <button class="g-item g-wide" type="button" data-index="1"><img src="images/trip/una-koz-view.jpg" alt="Осенний лес и белые скалы хребта Уна-Коз, вдали Главный Кавказский хребет" loading="lazy"><span>Хребет Уна-Коз</span></button>
-        <button class="g-item g-tall" type="button" data-index="2"><img src="images/trip/rufabgo-fall.jpg" alt="Водопад Руфабго падает в каменную чашу со слоистыми стенами" loading="lazy"><span>Водопад Руфабго</span></button>
-        <button class="g-item g-wide" type="button" data-index="3"><img src="images/trip/una-koz-arch.jpg" alt="Скальная арка на Уна-Козе, сквозь неё видна долина" loading="lazy"><span>Каменная арка на Уна-Козе</span></button>
-        <button class="g-item g-wide" type="button" data-index="4"><img src="images/trip/belaya.jpg" alt="Река Белая в скалистом русле среди осеннего леса" loading="lazy"><span>Река Белая</span></button>
-        <button class="g-item g-tall" type="button" data-index="5"><img src="images/trip/bridge-river.jpg" alt="Вид с моста на слоистое каменное русло горной реки" loading="lazy"><span>Вид с моста</span></button>
-        <button class="g-item g-wide" type="button" data-index="6"><img src="images/trip/hotel-window.jpg" alt="Вид из окна номера в отеле «Аммонит» на осенний склон и скалы" loading="lazy"><span>Утро в «Аммоните»: вид из окна</span></button>
-        <button class="g-item g-wide" type="button" data-index="7"><img src="images/trip/balloon.jpg" alt="Разноцветный воздушный шар над долиной на фоне осенней горы" loading="lazy"><span>Воздушный шар над долиной на закате</span></button>
+        <button class="g-item c2 tall" type="button" data-index="0"><img src="images/trip/hadzhokh.jpg" alt="Бирюзовая вода Хаджохской теснины между светлыми скалами" loading="lazy"><span>Хаджохская теснина</span></button>
+        <button class="g-item c4" type="button" data-index="1"><img src="images/trip/una-koz-view.jpg" alt="Осенний лес и белые скалы хребта Уна-Коз, вдали Главный Кавказский хребет" loading="lazy"><span>Хребет Уна-Коз</span></button>
+        <button class="g-item c2 tall" type="button" data-index="2"><img src="images/trip/rufabgo-fall.jpg" alt="Водопад Руфабго падает в каменную чашу со слоистыми стенами" loading="lazy"><span>Водопад Руфабго</span></button>
+        <button class="g-item c4" type="button" data-index="3"><img src="images/trip/una-koz-arch.jpg" alt="Скальная арка на Уна-Козе, сквозь неё видна долина" loading="lazy"><span>Каменная арка на Уна-Козе</span></button>
+        <button class="g-item c4" type="button" data-index="4"><img src="images/trip/lago-bench.jpg" alt="Скамейка с надписью «Горы в сердце, сердце в горах» над плато Лаго-Наки" loading="lazy"><span>«Горы в сердце, сердце в горах» · Лаго-Наки</span></button>
+        <button class="g-item c2 tall" type="button" data-index="5"><img src="images/trip/bridge-to-falls.jpg" alt="Бурная Белая с моста по дороге к водопадам Руфабго, справа впадает ручей" loading="lazy"><span>Белая с моста к водопадам Руфабго</span></button>
+        <button class="g-item c3" type="button" data-index="6"><img src="images/trip/lago-plateau.jpg" alt="Луга плато Лаго-Наки и пихтовый лес под скалой с соснами" loading="lazy"><span>Луга плато Лаго-Наки</span></button>
+        <button class="g-item c3" type="button" data-index="7"><img src="images/trip/granite-canyon-ours.jpg" alt="Слоистые серые скалы Гранитного каньона и река Белая" loading="lazy"><span>Гранитный каньон</span></button>
+        <button class="g-item c4" type="button" data-index="8"><img src="images/trip/belaya.jpg" alt="Река Белая в скалистом русле среди осеннего леса" loading="lazy"><span>Река Белая</span></button>
+        <button class="g-item c2" type="button" data-index="9"><img src="images/trip/hotel-window.jpg" alt="Вид из окна номера в отеле «Аммонит» на осенний склон и скалы" loading="lazy"><span>Утро в «Аммоните»: вид из окна</span></button>
+        <button class="g-item c6" type="button" data-index="10"><img src="images/trip/balloon.jpg" alt="Разноцветный воздушный шар над долиной на фоне осенней горы" loading="lazy"><span>Воздушный шар над долиной на закате</span></button>
       </div>
     </section>
 
@@ -199,36 +205,50 @@
       <div class="section-head reveal">
         <p class="kicker">Кухня</p>
         <h2 id="food-title">Наш стол в кафе «Лаго-Наки»</h2>
-        <p>Каменномостский, ул. Мира, 29а. Взяли четыре блюда, и все были вкусными. На второй вкладке то, что попробуем в следующий раз.</p>
+        <p>Каменномостский, ул. Мира, 29а. Всё, что заказывали, было вкусным. На второй вкладке то, что попробуем в следующий раз.</p>
       </div>
       <div class="food-tabs" role="tablist" aria-label="Блюда">
-        <button type="button" role="tab" aria-selected="true" aria-controls="food-ate" id="tab-ate">Попробовали · 4</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="food-next" id="tab-next" tabindex="-1">В следующий раз · 4</button>
+        <button type="button" role="tab" aria-selected="true" aria-controls="food-ate" id="tab-ate">Попробовали · 7</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="food-next" id="tab-next" tabindex="-1">В следующий раз · 3</button>
       </div>
       <div class="food-panel" id="food-ate" role="tabpanel" aria-labelledby="tab-ate">
         <article class="dish">
           <span class="dish-mark" aria-hidden="true">✓</span>
-          <h3>Шашлык</h3>
-          <p>Классика гор: мясо на углях, лук и зелень. После прогулки по ущелью лучше не придумаешь.</p>
+          <h3>Шашлык из свинины</h3>
+          <p>Сочное мясо на углях с луком и зеленью. После дня в горах самое то.</p>
         </article>
         <article class="dish">
           <span class="dish-mark" aria-hidden="true">✓</span>
           <h3>Лылыбж</h3>
-          <p>Адыгейское жаркое: говядина, томлённая в густом соусе с луком и специями. Самое «местное» блюдо вечера.</p>
+          <p>Адыгейское жаркое из говядины, томлённой в густом соусе с луком и специями. Брали с картофелем по-домашнему.</p>
         </article>
         <article class="dish">
           <span class="dish-mark" aria-hidden="true">✓</span>
-          <h3>Хычин</h3>
-          <p>Тонкая кавказская лепёшка с начинкой из сыра с картофелем или мясом. Подают горячим, с маслом.</p>
+          <h3>Шкворчащая сковородка</h3>
+          <p>Мясо с овощами и картофелем, которое приносят прямо на горячей сковороде.</p>
         </article>
         <article class="dish">
           <span class="dish-mark" aria-hidden="true">✓</span>
           <h3>Хачапури по-аджарски</h3>
           <p>Лодочка из теста с сыром, яйцом и кусочком масла. Блюдо грузинское, но на Кавказе его готовят повсюду.</p>
         </article>
+        <article class="dish">
+          <span class="dish-mark" aria-hidden="true">✓</span>
+          <h3>Хьалыжъу</h3>
+          <p>Жареные пирожки с адыгейским сыром, хрустящие снаружи и тягучие внутри.</p>
+        </article>
+        <article class="dish">
+          <span class="dish-mark" aria-hidden="true">✓</span>
+          <h3>Хычин</h3>
+          <p>Тонкая кавказская лепёшка с начинкой, подают горячей, с маслом.</p>
+        </article>
+        <article class="dish">
+          <span class="dish-mark" aria-hidden="true">✓</span>
+          <h3>Чай на травах с мёдом</h3>
+          <p>Горный травяной сбор и мёд. Лучшее завершение ужина.</p>
+        </article>
       </div>
       <div class="food-panel food-next" id="food-next" role="tabpanel" aria-labelledby="tab-next" hidden>
-        <article class="dish dish-photo"><img src="images/food-halyuz.jpg" alt="Жареные пирожки хьалыж" loading="lazy"><h3>Хьалыж</h3><p>Жареные пирожки с адыгейским сыром. Есть сразу, пока хрустят.</p></article>
         <article class="dish dish-photo"><img src="images/food-schips.jpg" alt="Щипс с пастэ" loading="lazy"><h3>Щипс с пастэ</h3><p>Густой пряный соус с курицей и плотная пшённая каша вместо хлеба.</p></article>
         <article class="dish dish-photo"><img src="images/food-cheese.jpg" alt="Адыгейский сыр" loading="lazy"><h3>Кояж</h3><p>Адыгейский сыр, жаренный с луком, перцем и сметаной.</p></article>
         <article class="dish dish-photo"><img src="images/food-guubat.jpg" alt="Слоёная выпечка гуубат" loading="lazy"><h3>Гуубат</h3><p>Слоёная выпечка с сыром или сладкая, с орехами и мёдом. К травяному чаю.</p></article>
@@ -274,7 +294,7 @@
       </div>
       <div class="practical-grid">
         <article class="stay-card stay-ours">
-          <button class="stay-photo" type="button" data-index="7" aria-label="Открыть фото: вид из окна нашего номера"><img src="images/trip/hotel-window.jpg" alt="Вид из окна номера в отеле «Аммонит»: деревянный подоконник, осенний склон и скалы хребта" loading="lazy"></button>
+          <button class="stay-photo" type="button" data-index="9" aria-label="Открыть фото: вид из окна нашего номера"><img src="images/trip/hotel-window.jpg" alt="Вид из окна номера в отеле «Аммонит»: деревянный подоконник, осенний склон и скалы хребта" loading="lazy"></button>
           <div class="stay-ours-copy">
             <span class="chip">Здесь жили мы</span>
             <h3>Отель «Аммонит», Даховская</h3>

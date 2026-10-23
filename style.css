@@ -55,6 +55,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
 a { color: inherit; }
 h1, h2, h3 { margin: 0; text-wrap: balance; }
 h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.7rem, 4.2vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; }
@@ -221,15 +222,15 @@ p { margin: 0; }
 /* ---------- Route stepper ---------- */
 .stepper-track {
   list-style: none; margin: 0 0 28px; padding: 0;
-  display: grid; grid-template-columns: repeat(6, 1fr); gap: 0;
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 0;
   position: relative;
 }
 .stepper-track::before {
-  content: ""; position: absolute; left: 8.33%; right: 8.33%; top: 21px; height: 2px;
+  content: ""; position: absolute; left: 7.14%; right: 7.14%; top: 21px; height: 2px;
   background: repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 14px);
 }
 .stepper-track .bar {
-  position: absolute; left: 8.33%; top: 21px; height: 2px; background: var(--beech);
+  position: absolute; left: 7.14%; top: 21px; height: 2px; background: var(--beech);
   width: 0; transition: width .5s ease;
 }
 .stepper-track li { display: grid; justify-items: center; position: relative; z-index: 1; }
@@ -265,6 +266,10 @@ p { margin: 0; }
   background: rgba(10,20,18,.65); color: #fff; backdrop-filter: blur(6px);
   font-size: .78rem; padding: 5px 10px; border-radius: 999px;
 }
+.stage-thumbs { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 8px; }
+.stage-thumbs button { width: 54px; height: 54px; padding: 0; border-radius: 10px; overflow: hidden; border: 2px solid rgba(255,255,255,.6); cursor: pointer; opacity: .75; transition: opacity .2s, border-color .2s; background: #1a3a35; }
+.stage-thumbs button img { width: 100%; height: 100%; object-fit: cover; }
+.stage-thumbs button[aria-pressed="true"] { opacity: 1; border-color: var(--beech); }
 .stage-copy { display: grid; gap: 16px; min-width: 0; }
 .stage-copy > h3 { font-family: var(--display); font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.1; letter-spacing: -0.02em; }
 .stage-copy > p:not(.stage-index) { color: var(--muted); }
@@ -282,17 +287,10 @@ p { margin: 0; }
 }
 .g-item {
   position: relative; padding: 0; border: 0; border-radius: 14px; overflow: hidden; cursor: zoom-in;
-  background: #1a3a35; grid-column: span 2; grid-row: span 2;
+  background: #1a3a35; grid-row: span 3;
 }
-.g-tall { grid-row: span 3; }
-.g-wide { grid-column: span 4; grid-row: span 3; }
-.g-full { grid-column: 1 / -1; grid-row: span 3; }
-.g-item:nth-child(1) { grid-column: span 2; }
-.g-item:nth-child(3) { grid-column: span 2; }
-.g-item:nth-child(5) { grid-column: span 4; }
-.g-item:nth-child(6) { grid-column: span 2; }
-.g-item:nth-child(7), .g-item:nth-child(8) { grid-column: span 3; }
-.g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease, filter .4s; }
+.c2 { grid-column: span 2; } .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c6 { grid-column: 1 / -1; }
+.g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
 .g-item:hover img { transform: scale(1.05); }
 .g-item span {
   position: absolute; left: 0; right: 0; bottom: 0; text-align: left;
@@ -300,10 +298,10 @@ p { margin: 0; }
   background: linear-gradient(0deg, rgba(5,15,13,.75), transparent);
 }
 @media (max-width: 760px) {
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 120px; }
-  .g-item, .g-item:nth-child(n) { grid-column: span 1; grid-row: span 2; }
-  .g-wide, .g-item.g-wide:nth-child(n) { grid-column: 1 / -1; grid-row: span 2; }
-  .g-full, .g-item.g-full:nth-child(n) { grid-column: 1 / -1; grid-row: span 2; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 120px; grid-auto-flow: dense; }
+  .g-item { grid-column: 1 / -1; grid-row: span 2; }
+  .g-item.tall { grid-column: span 1; grid-row: span 3; }
+  .g-item.tall:nth-child(6) { grid-column: 1 / -1; }
 }
 
 /* ---------- Lightbox ---------- */
